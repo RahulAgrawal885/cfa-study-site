@@ -1,0 +1,4794 @@
+{
+ "generated": "2026-10-19",
+ "start": "2026-10-26",
+ "examWindow": [
+  "2027-05-11",
+  "2027-05-17"
+ ],
+ "topics": [
+  {
+   "id": "quant",
+   "name": "Quantitative Methods",
+   "weight": "11–14%",
+   "hours": 30,
+   "weeks": 3,
+   "color": "#2a78d6",
+   "modules": [
+    {
+     "id": "quant/rates-and-returns",
+     "title": "Rates and Returns",
+     "topic": "quant",
+     "file": "content/quant/01-rates-and-returns.md"
+    },
+    {
+     "id": "quant/time-value-of-money",
+     "title": "Time Value of Money in Finance",
+     "topic": "quant",
+     "file": "content/quant/02-time-value-of-money.md"
+    },
+    {
+     "id": "quant/statistical-measures",
+     "title": "Statistical Measures of Asset Returns",
+     "topic": "quant",
+     "file": "content/quant/03-statistical-measures.md"
+    },
+    {
+     "id": "quant/probability-trees",
+     "title": "Probability Trees and Conditional Expectations",
+     "topic": "quant",
+     "file": "content/quant/04-probability-trees.md"
+    },
+    {
+     "id": "quant/portfolio-mathematics",
+     "title": "Portfolio Mathematics",
+     "topic": "quant",
+     "file": "content/quant/05-portfolio-mathematics.md"
+    },
+    {
+     "id": "quant/simulation-methods",
+     "title": "Simulation Methods",
+     "topic": "quant",
+     "file": "content/quant/06-simulation-methods.md"
+    },
+    {
+     "id": "quant/estimation-and-inference",
+     "title": "Estimation and Inference",
+     "topic": "quant",
+     "file": "content/quant/07-estimation-and-inference.md"
+    },
+    {
+     "id": "quant/hypothesis-testing",
+     "title": "Hypothesis Testing",
+     "topic": "quant",
+     "file": "content/quant/08-hypothesis-testing.md"
+    },
+    {
+     "id": "quant/tests-of-independence",
+     "title": "Parametric and Non-Parametric Tests of Independence",
+     "topic": "quant",
+     "file": "content/quant/09-tests-of-independence.md"
+    },
+    {
+     "id": "quant/simple-linear-regression",
+     "title": "Simple Linear Regression",
+     "topic": "quant",
+     "file": "content/quant/10-simple-linear-regression.md"
+    },
+    {
+     "id": "quant/big-data-techniques",
+     "title": "Introduction to Big Data Techniques",
+     "topic": "quant",
+     "file": "content/quant/11-big-data-techniques.md"
+    }
+   ]
+  },
+  {
+   "id": "econ",
+   "name": "Economics",
+   "weight": "6–9%",
+   "hours": 22,
+   "weeks": 2,
+   "color": "#1baf7a",
+   "modules": [
+    {
+     "id": "econ/market-structures",
+     "title": "Firms and Market Structures",
+     "topic": "econ",
+     "file": "content/econ/01-market-structures.md"
+    },
+    {
+     "id": "econ/business-cycles",
+     "title": "Understanding Business Cycles",
+     "topic": "econ",
+     "file": "content/econ/02-business-cycles.md"
+    },
+    {
+     "id": "econ/fiscal-policy",
+     "title": "Fiscal Policy",
+     "topic": "econ",
+     "file": "content/econ/03-fiscal-policy.md"
+    },
+    {
+     "id": "econ/monetary-policy",
+     "title": "Monetary Policy",
+     "topic": "econ",
+     "file": "content/econ/04-monetary-policy.md"
+    },
+    {
+     "id": "econ/geopolitics",
+     "title": "Introduction to Geopolitics",
+     "topic": "econ",
+     "file": "content/econ/05-geopolitics.md"
+    },
+    {
+     "id": "econ/international-trade",
+     "title": "International Trade",
+     "topic": "econ",
+     "file": "content/econ/06-international-trade.md"
+    },
+    {
+     "id": "econ/capital-flows-fx",
+     "title": "Capital Flows and the FX Market",
+     "topic": "econ",
+     "file": "content/econ/07-capital-flows-fx.md"
+    },
+    {
+     "id": "econ/exchange-rate-calculations",
+     "title": "Exchange Rate Calculations",
+     "topic": "econ",
+     "file": "content/econ/08-exchange-rate-calculations.md"
+    }
+   ]
+  },
+  {
+   "id": "fsa",
+   "name": "Financial Statement Analysis",
+   "weight": "11–14%",
+   "hours": 48,
+   "weeks": 4,
+   "color": "#e06c1f",
+   "modules": [
+    {
+     "id": "fsa/intro-fsa",
+     "title": "Introduction to Financial Statement Analysis",
+     "topic": "fsa",
+     "file": "content/fsa/01-intro-fsa.md"
+    },
+    {
+     "id": "fsa/income-statements",
+     "title": "Analyzing Income Statements",
+     "topic": "fsa",
+     "file": "content/fsa/02-income-statements.md"
+    },
+    {
+     "id": "fsa/balance-sheets",
+     "title": "Analyzing Balance Sheets",
+     "topic": "fsa",
+     "file": "content/fsa/03-balance-sheets.md"
+    },
+    {
+     "id": "fsa/cash-flows-1",
+     "title": "Analyzing Statements of Cash Flows I",
+     "topic": "fsa",
+     "file": "content/fsa/04-cash-flows-1.md"
+    },
+    {
+     "id": "fsa/cash-flows-2",
+     "title": "Analyzing Statements of Cash Flows II",
+     "topic": "fsa",
+     "file": "content/fsa/05-cash-flows-2.md"
+    },
+    {
+     "id": "fsa/inventories",
+     "title": "Analysis of Inventories",
+     "topic": "fsa",
+     "file": "content/fsa/06-inventories.md"
+    },
+    {
+     "id": "fsa/long-term-assets",
+     "title": "Analysis of Long-Term Assets",
+     "topic": "fsa",
+     "file": "content/fsa/07-long-term-assets.md"
+    },
+    {
+     "id": "fsa/long-term-liabilities",
+     "title": "Topics in Long-Term Liabilities and Equity",
+     "topic": "fsa",
+     "file": "content/fsa/08-long-term-liabilities.md"
+    },
+    {
+     "id": "fsa/income-taxes",
+     "title": "Analysis of Income Taxes",
+     "topic": "fsa",
+     "file": "content/fsa/09-income-taxes.md"
+    },
+    {
+     "id": "fsa/reporting-quality",
+     "title": "Financial Reporting Quality",
+     "topic": "fsa",
+     "file": "content/fsa/10-reporting-quality.md"
+    },
+    {
+     "id": "fsa/analysis-techniques",
+     "title": "Financial Analysis Techniques",
+     "topic": "fsa",
+     "file": "content/fsa/11-analysis-techniques.md"
+    },
+    {
+     "id": "fsa/fs-modeling",
+     "title": "Introduction to Financial Statement Modeling",
+     "topic": "fsa",
+     "file": "content/fsa/12-fs-modeling.md"
+    }
+   ]
+  },
+  {
+   "id": "corp",
+   "name": "Corporate Issuers",
+   "weight": "6–9%",
+   "hours": 12,
+   "weeks": 1,
+   "color": "#8a5cd1",
+   "modules": [
+    {
+     "id": "corp/organizational-forms",
+     "title": "Organizational Forms, Corporate Issuer Features, and Ownership",
+     "topic": "corp",
+     "file": "content/corp/01-organizational-forms.md"
+    },
+    {
+     "id": "corp/stakeholders-governance",
+     "title": "Investors, Other Stakeholders and Corporate Governance",
+     "topic": "corp",
+     "file": "content/corp/02-stakeholders-governance.md"
+    },
+    {
+     "id": "corp/working-capital",
+     "title": "Working Capital and Liquidity",
+     "topic": "corp",
+     "file": "content/corp/03-working-capital.md"
+    },
+    {
+     "id": "corp/capital-investments",
+     "title": "Capital Investments and Capital Allocation",
+     "topic": "corp",
+     "file": "content/corp/04-capital-investments.md"
+    },
+    {
+     "id": "corp/capital-structure",
+     "title": "Capital Structure",
+     "topic": "corp",
+     "file": "content/corp/05-capital-structure.md"
+    },
+    {
+     "id": "corp/business-models",
+     "title": "Business Models",
+     "topic": "corp",
+     "file": "content/corp/06-business-models.md"
+    }
+   ]
+  },
+  {
+   "id": "equity",
+   "name": "Equity Investments",
+   "weight": "11–14%",
+   "hours": 26,
+   "weeks": 2,
+   "color": "#d23f6a",
+   "modules": [
+    {
+     "id": "equity/market-organization",
+     "title": "Market Organization and Structure",
+     "topic": "equity",
+     "file": "content/equity/01-market-organization.md"
+    },
+    {
+     "id": "equity/market-indexes",
+     "title": "Security Market Indexes",
+     "topic": "equity",
+     "file": "content/equity/02-market-indexes.md"
+    },
+    {
+     "id": "equity/market-efficiency",
+     "title": "Market Efficiency",
+     "topic": "equity",
+     "file": "content/equity/03-market-efficiency.md"
+    },
+    {
+     "id": "equity/equity-securities",
+     "title": "Overview of Equity Securities",
+     "topic": "equity",
+     "file": "content/equity/04-equity-securities.md"
+    },
+    {
+     "id": "equity/company-analysis-past",
+     "title": "Company Analysis: Past and Present",
+     "topic": "equity",
+     "file": "content/equity/05-company-analysis-past.md"
+    },
+    {
+     "id": "equity/industry-analysis",
+     "title": "Industry and Competitive Analysis",
+     "topic": "equity",
+     "file": "content/equity/06-industry-analysis.md"
+    },
+    {
+     "id": "equity/company-forecasting",
+     "title": "Company Analysis: Forecasting",
+     "topic": "equity",
+     "file": "content/equity/07-company-forecasting.md"
+    },
+    {
+     "id": "equity/equity-valuation",
+     "title": "Equity Valuation: Concepts and Basic Tools",
+     "topic": "equity",
+     "file": "content/equity/08-equity-valuation.md"
+    }
+   ]
+  },
+  {
+   "id": "fixed-income",
+   "name": "Fixed Income",
+   "weight": "11–14%",
+   "hours": 38,
+   "weeks": 3,
+   "color": "#0f8fa0",
+   "modules": [
+    {
+     "id": "fixed-income/instrument-features",
+     "title": "Fixed-Income Instrument Features",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/01-instrument-features.md"
+    },
+    {
+     "id": "fixed-income/cash-flows-and-types",
+     "title": "Fixed-Income Cash Flows and Types",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/02-cash-flows-and-types.md"
+    },
+    {
+     "id": "fixed-income/issuance-and-trading",
+     "title": "Fixed-Income Issuance and Trading",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/03-issuance-and-trading.md"
+    },
+    {
+     "id": "fixed-income/corporate-markets",
+     "title": "Fixed-Income Markets for Corporate Issuers",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/04-corporate-markets.md"
+    },
+    {
+     "id": "fixed-income/government-markets",
+     "title": "Fixed-Income Markets for Government Issuers",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/05-government-markets.md"
+    },
+    {
+     "id": "fixed-income/prices-and-yields",
+     "title": "Bond Valuation: Prices and Yields",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/06-prices-and-yields.md"
+    },
+    {
+     "id": "fixed-income/fixed-rate-yields",
+     "title": "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/07-fixed-rate-yields.md"
+    },
+    {
+     "id": "fixed-income/floating-rate-yields",
+     "title": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/08-floating-rate-yields.md"
+    },
+    {
+     "id": "fixed-income/term-structure",
+     "title": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/09-term-structure.md"
+    },
+    {
+     "id": "fixed-income/interest-rate-risk",
+     "title": "Interest Rate Risk and Return",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/10-interest-rate-risk.md"
+    },
+    {
+     "id": "fixed-income/duration",
+     "title": "Yield-Based Bond Duration Measures and Properties",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/11-duration.md"
+    },
+    {
+     "id": "fixed-income/convexity",
+     "title": "Yield-Based Bond Convexity and Portfolio Properties",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/12-convexity.md"
+    },
+    {
+     "id": "fixed-income/curve-based-risk",
+     "title": "Curve-Based and Empirical Fixed-Income Risk Measures",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/13-curve-based-risk.md"
+    },
+    {
+     "id": "fixed-income/credit-risk",
+     "title": "Credit Risk",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/14-credit-risk.md"
+    },
+    {
+     "id": "fixed-income/credit-government",
+     "title": "Credit Analysis for Government Issuers",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/15-credit-government.md"
+    },
+    {
+     "id": "fixed-income/credit-corporate",
+     "title": "Credit Analysis for Corporate Issuers",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/16-credit-corporate.md"
+    },
+    {
+     "id": "fixed-income/securitization",
+     "title": "Fixed-Income Securitization",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/17-securitization.md"
+    },
+    {
+     "id": "fixed-income/abs",
+     "title": "Asset-Backed Security (ABS) Instrument and Market Features",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/18-abs.md"
+    },
+    {
+     "id": "fixed-income/mbs",
+     "title": "Mortgage-Backed Security (MBS) Instrument and Market Features",
+     "topic": "fixed-income",
+     "file": "content/fixed-income/19-mbs.md"
+    }
+   ]
+  },
+  {
+   "id": "derivatives",
+   "name": "Derivatives and Risk Management",
+   "weight": "5–8%",
+   "hours": 24,
+   "weeks": 2,
+   "color": "#b8860b",
+   "modules": [
+    {
+     "id": "derivatives/derivative-markets",
+     "title": "Derivative Instrument and Derivative Market Features",
+     "topic": "derivatives",
+     "file": "content/derivatives/01-derivative-markets.md"
+    },
+    {
+     "id": "derivatives/forwards-and-contingent-claims",
+     "title": "Forward Commitment and Contingent Claim Features and Instruments",
+     "topic": "derivatives",
+     "file": "content/derivatives/02-forwards-and-contingent-claims.md"
+    },
+    {
+     "id": "derivatives/derivative-uses",
+     "title": "Derivative Benefits, Risks, and Issuer and Investor Uses",
+     "topic": "derivatives",
+     "file": "content/derivatives/03-derivative-uses.md"
+    },
+    {
+     "id": "derivatives/arbitrage-cost-of-carry",
+     "title": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+     "topic": "derivatives",
+     "file": "content/derivatives/04-arbitrage-cost-of-carry.md"
+    },
+    {
+     "id": "derivatives/forward-pricing",
+     "title": "Pricing and Valuation of Forward Contracts",
+     "topic": "derivatives",
+     "file": "content/derivatives/05-forward-pricing.md"
+    },
+    {
+     "id": "derivatives/futures-pricing",
+     "title": "Pricing and Valuation of Futures Contracts",
+     "topic": "derivatives",
+     "file": "content/derivatives/06-futures-pricing.md"
+    },
+    {
+     "id": "derivatives/swap-pricing",
+     "title": "Pricing and Valuation of Interest Rate Swaps and Other Swaps",
+     "topic": "derivatives",
+     "file": "content/derivatives/07-swap-pricing.md"
+    },
+    {
+     "id": "derivatives/option-pricing",
+     "title": "Pricing and Valuation of Options",
+     "topic": "derivatives",
+     "file": "content/derivatives/08-option-pricing.md"
+    },
+    {
+     "id": "derivatives/put-call-parity",
+     "title": "Option Replication Using Put–Call Parity",
+     "topic": "derivatives",
+     "file": "content/derivatives/09-put-call-parity.md"
+    },
+    {
+     "id": "derivatives/binomial-model",
+     "title": "Valuing a Derivative Using a One-Period Binomial Model",
+     "topic": "derivatives",
+     "file": "content/derivatives/10-binomial-model.md"
+    }
+   ]
+  },
+  {
+   "id": "alternatives",
+   "name": "Alternative Investments",
+   "weight": "7–10%",
+   "hours": 12,
+   "weeks": 1,
+   "color": "#5a7d2a",
+   "modules": [
+    {
+     "id": "alternatives/alt-features",
+     "title": "Alternative Investment Features, Methods, and Structures",
+     "topic": "alternatives",
+     "file": "content/alternatives/01-alt-features.md"
+    },
+    {
+     "id": "alternatives/alt-performance",
+     "title": "Alternative Investment Performance and Returns",
+     "topic": "alternatives",
+     "file": "content/alternatives/02-alt-performance.md"
+    },
+    {
+     "id": "alternatives/private-capital",
+     "title": "Investments in Private Capital: Equity and Debt",
+     "topic": "alternatives",
+     "file": "content/alternatives/03-private-capital.md"
+    },
+    {
+     "id": "alternatives/real-estate-infrastructure",
+     "title": "Real Estate and Infrastructure",
+     "topic": "alternatives",
+     "file": "content/alternatives/04-real-estate-infrastructure.md"
+    },
+    {
+     "id": "alternatives/natural-resources",
+     "title": "Natural Resources",
+     "topic": "alternatives",
+     "file": "content/alternatives/05-natural-resources.md"
+    },
+    {
+     "id": "alternatives/hedge-funds",
+     "title": "Hedge Funds",
+     "topic": "alternatives",
+     "file": "content/alternatives/06-hedge-funds.md"
+    },
+    {
+     "id": "alternatives/digital-assets",
+     "title": "Introduction to Digital Assets",
+     "topic": "alternatives",
+     "file": "content/alternatives/07-digital-assets.md"
+    }
+   ]
+  },
+  {
+   "id": "portfolio",
+   "name": "Portfolio Construction",
+   "weight": "8–12%",
+   "hours": 12,
+   "weeks": 1,
+   "color": "#6b6bd6",
+   "modules": [
+    {
+     "id": "portfolio/pm-overview",
+     "title": "Portfolio Management: An Overview",
+     "topic": "portfolio",
+     "file": "content/portfolio/01-pm-overview.md"
+    },
+    {
+     "id": "portfolio/risk-return-1",
+     "title": "Portfolio Risk and Return: Part I",
+     "topic": "portfolio",
+     "file": "content/portfolio/02-risk-return-1.md"
+    },
+    {
+     "id": "portfolio/risk-return-2",
+     "title": "Portfolio Risk and Return: Part II (CAPM)",
+     "topic": "portfolio",
+     "file": "content/portfolio/03-risk-return-2.md"
+    },
+    {
+     "id": "portfolio/portfolio-planning",
+     "title": "Basics of Portfolio Planning and Construction",
+     "topic": "portfolio",
+     "file": "content/portfolio/04-portfolio-planning.md"
+    },
+    {
+     "id": "portfolio/behavioral-biases",
+     "title": "The Behavioral Biases of Individuals",
+     "topic": "portfolio",
+     "file": "content/portfolio/05-behavioral-biases.md"
+    },
+    {
+     "id": "portfolio/risk-management",
+     "title": "Introduction to Risk Management",
+     "topic": "portfolio",
+     "file": "content/portfolio/06-risk-management.md"
+    }
+   ]
+  },
+  {
+   "id": "ethics",
+   "name": "Ethical and Professional Standards",
+   "weight": "10–15%",
+   "hours": 24,
+   "weeks": 2,
+   "color": "#c0392b",
+   "modules": [
+    {
+     "id": "ethics/ethics-and-trust",
+     "title": "Ethics and Trust in the Investment Profession",
+     "topic": "ethics",
+     "file": "content/ethics/01-ethics-and-trust.md"
+    },
+    {
+     "id": "ethics/code-and-standards",
+     "title": "Code of Ethics and Standards of Professional Conduct",
+     "topic": "ethics",
+     "file": "content/ethics/02-code-and-standards.md"
+    },
+    {
+     "id": "ethics/standard-1",
+     "title": "Standard I: Professionalism",
+     "topic": "ethics",
+     "file": "content/ethics/03-standard-1.md"
+    },
+    {
+     "id": "ethics/standard-2",
+     "title": "Standard II: Integrity of Capital Markets",
+     "topic": "ethics",
+     "file": "content/ethics/04-standard-2.md"
+    },
+    {
+     "id": "ethics/standard-3",
+     "title": "Standard III: Duties to Clients",
+     "topic": "ethics",
+     "file": "content/ethics/05-standard-3.md"
+    },
+    {
+     "id": "ethics/standard-4",
+     "title": "Standard IV: Duties to Employers",
+     "topic": "ethics",
+     "file": "content/ethics/06-standard-4.md"
+    },
+    {
+     "id": "ethics/standard-5",
+     "title": "Standard V: Investment Analysis, Recommendations, and Actions",
+     "topic": "ethics",
+     "file": "content/ethics/07-standard-5.md"
+    },
+    {
+     "id": "ethics/standard-6",
+     "title": "Standard VI: Conflicts of Interest",
+     "topic": "ethics",
+     "file": "content/ethics/08-standard-6.md"
+    },
+    {
+     "id": "ethics/standard-7",
+     "title": "Standard VII: Responsibilities as a CFA Member or Candidate",
+     "topic": "ethics",
+     "file": "content/ethics/09-standard-7.md"
+    },
+    {
+     "id": "ethics/gips",
+     "title": "Introduction to the Global Investment Performance Standards (GIPS)",
+     "topic": "ethics",
+     "file": "content/ethics/10-gips.md"
+    },
+    {
+     "id": "ethics/ethics-application",
+     "title": "Ethics Application: Case Practice",
+     "topic": "ethics",
+     "file": "content/ethics/11-ethics-application.md"
+    }
+   ]
+  }
+ ],
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-10-26",
+   "weekday": "Mon",
+   "week": 1,
+   "phase": 1,
+   "type": "kickoff",
+   "title": "Kick-off: set up your study kit",
+   "minutes": 60,
+   "tasks": [
+    "Register for the May 2027 window (deadline 10 Feb 2027) and book your test centre seat",
+    "Buy a TI BA II Plus calculator",
+    "Choose ONE prep provider (Kaplan Schweser, IFT, Mark Meldrum, AnalystPrep or UWorld)",
+    "Install Anki for flashcards",
+    "Try the free CFA Institute Level I sample questions to see the question style"
+   ],
+   "modules": []
+  },
+  {
+   "day": 2,
+   "date": "2026-10-27",
+   "weekday": "Tue",
+   "week": 1,
+   "phase": 1,
+   "type": "learn",
+   "topic": "quant",
+   "title": "Rates and Returns",
+   "minutes": 90,
+   "tasks": [
+    "Set up your BA II Plus once (2nd FORMAT → 9 decimals, AOS, P/Y = 1)",
+    "New topic: Quantitative Methods (11–14% of the exam, about 30 h)",
+    "Read the learning outcome statements first",
+    "Learn: Rates and Returns",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "quant/rates-and-returns"
+   ]
+  },
+  {
+   "day": 3,
+   "date": "2026-10-28",
+   "weekday": "Wed",
+   "week": 1,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "quant",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 4,
+   "date": "2026-10-29",
+   "weekday": "Thu",
+   "week": 1,
+   "phase": 1,
+   "type": "learn",
+   "topic": "quant",
+   "title": "Time Value of Money in Finance",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Time Value of Money in Finance",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "quant/time-value-of-money"
+   ]
+  },
+  {
+   "day": 5,
+   "date": "2026-10-30",
+   "weekday": "Fri",
+   "week": 1,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "quant",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 6,
+   "date": "2026-10-31",
+   "weekday": "Sat",
+   "week": 1,
+   "phase": 1,
+   "type": "learn",
+   "topic": "quant",
+   "title": "Statistical Measures of Asset Returns · Probability Trees and Conditional Expectations",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Statistical Measures of Asset Returns",
+    "Learn: Probability Trees and Conditional Expectations",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "quant/statistical-measures",
+    "quant/probability-trees"
+   ]
+  },
+  {
+   "day": 7,
+   "date": "2026-11-01",
+   "weekday": "Sun",
+   "week": 1,
+   "phase": 1,
+   "type": "practice",
+   "topic": "quant",
+   "title": "Quantitative Methods: practice and error log",
+   "minutes": 180,
+   "tasks": [
+    "Practice questions on this week's modules",
+    "Re-read this week's error log",
+    "15–20 mixed questions from older topics"
+   ],
+   "modules": [
+    "quant/rates-and-returns",
+    "quant/time-value-of-money",
+    "quant/statistical-measures",
+    "quant/probability-trees"
+   ]
+  },
+  {
+   "day": 8,
+   "date": "2026-11-02",
+   "weekday": "Mon",
+   "week": 2,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "quant",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 9,
+   "date": "2026-11-03",
+   "weekday": "Tue",
+   "week": 2,
+   "phase": 1,
+   "type": "learn",
+   "topic": "quant",
+   "title": "Portfolio Mathematics",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Portfolio Mathematics",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "quant/portfolio-mathematics"
+   ]
+  },
+  {
+   "day": 10,
+   "date": "2026-11-04",
+   "weekday": "Wed",
+   "week": 2,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "quant",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 11,
+   "date": "2026-11-05",
+   "weekday": "Thu",
+   "week": 2,
+   "phase": 1,
+   "type": "learn",
+   "topic": "quant",
+   "title": "Quantitative Methods: practice",
+   "minutes": 90,
+   "tasks": [
+    "Catch-up and practice questions on this week's Quantitative Methods modules",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "quant/portfolio-mathematics",
+    "quant/simulation-methods",
+    "quant/estimation-and-inference"
+   ]
+  },
+  {
+   "day": 12,
+   "date": "2026-11-06",
+   "weekday": "Fri",
+   "week": 2,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "quant",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 13,
+   "date": "2026-11-07",
+   "weekday": "Sat",
+   "week": 2,
+   "phase": 1,
+   "type": "learn",
+   "topic": "quant",
+   "title": "Simulation Methods · Estimation and Inference",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Simulation Methods",
+    "Learn: Estimation and Inference",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "quant/simulation-methods",
+    "quant/estimation-and-inference"
+   ]
+  },
+  {
+   "day": 14,
+   "date": "2026-11-08",
+   "weekday": "Sun",
+   "week": 2,
+   "phase": 1,
+   "type": "practice",
+   "topic": "quant",
+   "title": "Quantitative Methods: practice and error log",
+   "minutes": 180,
+   "tasks": [
+    "Practice questions on this week's modules",
+    "Re-read this week's error log",
+    "15–20 mixed questions from older topics"
+   ],
+   "modules": [
+    "quant/portfolio-mathematics",
+    "quant/simulation-methods",
+    "quant/estimation-and-inference"
+   ]
+  },
+  {
+   "day": 15,
+   "date": "2026-11-09",
+   "weekday": "Mon",
+   "week": 3,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "quant",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 16,
+   "date": "2026-11-10",
+   "weekday": "Tue",
+   "week": 3,
+   "phase": 1,
+   "type": "learn",
+   "topic": "quant",
+   "title": "Hypothesis Testing",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Hypothesis Testing",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "quant/hypothesis-testing"
+   ]
+  },
+  {
+   "day": 17,
+   "date": "2026-11-11",
+   "weekday": "Wed",
+   "week": 3,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "quant",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 18,
+   "date": "2026-11-12",
+   "weekday": "Thu",
+   "week": 3,
+   "phase": 1,
+   "type": "learn",
+   "topic": "quant",
+   "title": "Parametric and Non-Parametric Tests of Independence",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Parametric and Non-Parametric Tests of Independence",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "quant/tests-of-independence"
+   ]
+  },
+  {
+   "day": 19,
+   "date": "2026-11-13",
+   "weekday": "Fri",
+   "week": 3,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "quant",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 20,
+   "date": "2026-11-14",
+   "weekday": "Sat",
+   "week": 3,
+   "phase": 1,
+   "type": "learn",
+   "topic": "quant",
+   "title": "Simple Linear Regression · Introduction to Big Data Techniques",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Simple Linear Regression",
+    "Learn: Introduction to Big Data Techniques",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "quant/simple-linear-regression",
+    "quant/big-data-techniques"
+   ]
+  },
+  {
+   "day": 21,
+   "date": "2026-11-15",
+   "weekday": "Sun",
+   "week": 3,
+   "phase": 1,
+   "type": "test",
+   "topic": "quant",
+   "title": "Quantitative Methods: topic test",
+   "minutes": 180,
+   "tasks": [
+    "Timed topic test at 90 seconds a question; aim for 70% or more",
+    "Below 70%? Spend one extra session on your error log before moving on",
+    "Re-read this week's error log"
+   ],
+   "modules": [
+    "quant/rates-and-returns",
+    "quant/time-value-of-money",
+    "quant/statistical-measures",
+    "quant/probability-trees",
+    "quant/portfolio-mathematics",
+    "quant/simulation-methods",
+    "quant/estimation-and-inference",
+    "quant/hypothesis-testing",
+    "quant/tests-of-independence",
+    "quant/simple-linear-regression",
+    "quant/big-data-techniques"
+   ]
+  },
+  {
+   "day": 22,
+   "date": "2026-11-16",
+   "weekday": "Mon",
+   "week": 4,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "econ",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 23,
+   "date": "2026-11-17",
+   "weekday": "Tue",
+   "week": 4,
+   "phase": 1,
+   "type": "learn",
+   "topic": "econ",
+   "title": "Firms and Market Structures",
+   "minutes": 90,
+   "tasks": [
+    "New topic: Economics (6–9% of the exam, about 22 h)",
+    "Read the learning outcome statements first",
+    "Learn: Firms and Market Structures",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "econ/market-structures"
+   ]
+  },
+  {
+   "day": 24,
+   "date": "2026-11-18",
+   "weekday": "Wed",
+   "week": 4,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "econ",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 25,
+   "date": "2026-11-19",
+   "weekday": "Thu",
+   "week": 4,
+   "phase": 1,
+   "type": "learn",
+   "topic": "econ",
+   "title": "Understanding Business Cycles",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Understanding Business Cycles",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "econ/business-cycles"
+   ]
+  },
+  {
+   "day": 26,
+   "date": "2026-11-20",
+   "weekday": "Fri",
+   "week": 4,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "econ",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 27,
+   "date": "2026-11-21",
+   "weekday": "Sat",
+   "week": 4,
+   "phase": 1,
+   "type": "learn",
+   "topic": "econ",
+   "title": "Fiscal Policy · Monetary Policy",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Fiscal Policy",
+    "Learn: Monetary Policy",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "econ/fiscal-policy",
+    "econ/monetary-policy"
+   ]
+  },
+  {
+   "day": 28,
+   "date": "2026-11-22",
+   "weekday": "Sun",
+   "week": 4,
+   "phase": 1,
+   "type": "practice",
+   "topic": "econ",
+   "title": "Economics: practice and error log",
+   "minutes": 180,
+   "tasks": [
+    "Practice questions on this week's modules",
+    "Re-read this week's error log",
+    "15–20 mixed questions from older topics",
+    "45 min review: Quantitative Methods"
+   ],
+   "modules": [
+    "econ/market-structures",
+    "econ/business-cycles",
+    "econ/fiscal-policy",
+    "econ/monetary-policy"
+   ]
+  },
+  {
+   "day": 29,
+   "date": "2026-11-23",
+   "weekday": "Mon",
+   "week": 5,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "econ",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 30,
+   "date": "2026-11-24",
+   "weekday": "Tue",
+   "week": 5,
+   "phase": 1,
+   "type": "learn",
+   "topic": "econ",
+   "title": "Introduction to Geopolitics",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Introduction to Geopolitics",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "econ/geopolitics"
+   ]
+  },
+  {
+   "day": 31,
+   "date": "2026-11-25",
+   "weekday": "Wed",
+   "week": 5,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "econ",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 32,
+   "date": "2026-11-26",
+   "weekday": "Thu",
+   "week": 5,
+   "phase": 1,
+   "type": "learn",
+   "topic": "econ",
+   "title": "International Trade",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: International Trade",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "econ/international-trade"
+   ]
+  },
+  {
+   "day": 33,
+   "date": "2026-11-27",
+   "weekday": "Fri",
+   "week": 5,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "econ",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 34,
+   "date": "2026-11-28",
+   "weekday": "Sat",
+   "week": 5,
+   "phase": 1,
+   "type": "learn",
+   "topic": "econ",
+   "title": "Capital Flows and the FX Market · Exchange Rate Calculations",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Capital Flows and the FX Market",
+    "Learn: Exchange Rate Calculations",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "econ/capital-flows-fx",
+    "econ/exchange-rate-calculations"
+   ]
+  },
+  {
+   "day": 35,
+   "date": "2026-11-29",
+   "weekday": "Sun",
+   "week": 5,
+   "phase": 1,
+   "type": "test",
+   "topic": "econ",
+   "title": "Economics: topic test",
+   "minutes": 180,
+   "tasks": [
+    "Timed topic test at 90 seconds a question; aim for 70% or more",
+    "Below 70%? Spend one extra session on your error log before moving on",
+    "Re-read this week's error log",
+    "45 min review: Quantitative Methods"
+   ],
+   "modules": [
+    "econ/market-structures",
+    "econ/business-cycles",
+    "econ/fiscal-policy",
+    "econ/monetary-policy",
+    "econ/geopolitics",
+    "econ/international-trade",
+    "econ/capital-flows-fx",
+    "econ/exchange-rate-calculations"
+   ]
+  },
+  {
+   "day": 36,
+   "date": "2026-11-30",
+   "weekday": "Mon",
+   "week": 6,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 37,
+   "date": "2026-12-01",
+   "weekday": "Tue",
+   "week": 6,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Introduction to Financial Statement Analysis",
+   "minutes": 90,
+   "tasks": [
+    "New topic: Financial Statement Analysis (11–14% of the exam, about 48 h)",
+    "Read the learning outcome statements first",
+    "Learn: Introduction to Financial Statement Analysis",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/intro-fsa"
+   ]
+  },
+  {
+   "day": 38,
+   "date": "2026-12-02",
+   "weekday": "Wed",
+   "week": 6,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 39,
+   "date": "2026-12-03",
+   "weekday": "Thu",
+   "week": 6,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Financial Statement Analysis: practice",
+   "minutes": 90,
+   "tasks": [
+    "Catch-up and practice questions on this week's Financial Statement Analysis modules",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/intro-fsa",
+    "fsa/income-statements",
+    "fsa/balance-sheets"
+   ]
+  },
+  {
+   "day": 40,
+   "date": "2026-12-04",
+   "weekday": "Fri",
+   "week": 6,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 41,
+   "date": "2026-12-05",
+   "weekday": "Sat",
+   "week": 6,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Analyzing Income Statements · Analyzing Balance Sheets",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Analyzing Income Statements",
+    "Learn: Analyzing Balance Sheets",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/income-statements",
+    "fsa/balance-sheets"
+   ]
+  },
+  {
+   "day": 42,
+   "date": "2026-12-06",
+   "weekday": "Sun",
+   "week": 6,
+   "phase": 1,
+   "type": "practice",
+   "topic": "fsa",
+   "title": "Financial Statement Analysis: practice and error log",
+   "minutes": 180,
+   "tasks": [
+    "Practice questions on this week's modules",
+    "Re-read this week's error log",
+    "15–20 mixed questions from older topics",
+    "45 min review: Quantitative Methods"
+   ],
+   "modules": [
+    "fsa/intro-fsa",
+    "fsa/income-statements",
+    "fsa/balance-sheets"
+   ]
+  },
+  {
+   "day": 43,
+   "date": "2026-12-07",
+   "weekday": "Mon",
+   "week": 7,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 44,
+   "date": "2026-12-08",
+   "weekday": "Tue",
+   "week": 7,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Analyzing Statements of Cash Flows I",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Analyzing Statements of Cash Flows I",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/cash-flows-1"
+   ]
+  },
+  {
+   "day": 45,
+   "date": "2026-12-09",
+   "weekday": "Wed",
+   "week": 7,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 46,
+   "date": "2026-12-10",
+   "weekday": "Thu",
+   "week": 7,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Financial Statement Analysis: practice",
+   "minutes": 90,
+   "tasks": [
+    "Catch-up and practice questions on this week's Financial Statement Analysis modules",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/cash-flows-1",
+    "fsa/cash-flows-2",
+    "fsa/inventories"
+   ]
+  },
+  {
+   "day": 47,
+   "date": "2026-12-11",
+   "weekday": "Fri",
+   "week": 7,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 48,
+   "date": "2026-12-12",
+   "weekday": "Sat",
+   "week": 7,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Analyzing Statements of Cash Flows II · Analysis of Inventories",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Analyzing Statements of Cash Flows II",
+    "Learn: Analysis of Inventories",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/cash-flows-2",
+    "fsa/inventories"
+   ]
+  },
+  {
+   "day": 49,
+   "date": "2026-12-13",
+   "weekday": "Sun",
+   "week": 7,
+   "phase": 1,
+   "type": "practice",
+   "topic": "fsa",
+   "title": "Financial Statement Analysis: practice and error log",
+   "minutes": 180,
+   "tasks": [
+    "Practice questions on this week's modules",
+    "Re-read this week's error log",
+    "15–20 mixed questions from older topics",
+    "45 min review: Economics"
+   ],
+   "modules": [
+    "fsa/cash-flows-1",
+    "fsa/cash-flows-2",
+    "fsa/inventories"
+   ]
+  },
+  {
+   "day": 50,
+   "date": "2026-12-14",
+   "weekday": "Mon",
+   "week": 8,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 51,
+   "date": "2026-12-15",
+   "weekday": "Tue",
+   "week": 8,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Analysis of Long-Term Assets",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Analysis of Long-Term Assets",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/long-term-assets"
+   ]
+  },
+  {
+   "day": 52,
+   "date": "2026-12-16",
+   "weekday": "Wed",
+   "week": 8,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 53,
+   "date": "2026-12-17",
+   "weekday": "Thu",
+   "week": 8,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Financial Statement Analysis: practice",
+   "minutes": 90,
+   "tasks": [
+    "Catch-up and practice questions on this week's Financial Statement Analysis modules",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/long-term-assets",
+    "fsa/long-term-liabilities",
+    "fsa/income-taxes"
+   ]
+  },
+  {
+   "day": 54,
+   "date": "2026-12-18",
+   "weekday": "Fri",
+   "week": 8,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 55,
+   "date": "2026-12-19",
+   "weekday": "Sat",
+   "week": 8,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Topics in Long-Term Liabilities and Equity · Analysis of Income Taxes",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Topics in Long-Term Liabilities and Equity",
+    "Learn: Analysis of Income Taxes",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/long-term-liabilities",
+    "fsa/income-taxes"
+   ]
+  },
+  {
+   "day": 56,
+   "date": "2026-12-20",
+   "weekday": "Sun",
+   "week": 8,
+   "phase": 1,
+   "type": "practice",
+   "topic": "fsa",
+   "title": "Financial Statement Analysis: practice and error log",
+   "minutes": 180,
+   "tasks": [
+    "Practice questions on this week's modules",
+    "Re-read this week's error log",
+    "15–20 mixed questions from older topics",
+    "45 min review: Quantitative Methods"
+   ],
+   "modules": [
+    "fsa/long-term-assets",
+    "fsa/long-term-liabilities",
+    "fsa/income-taxes"
+   ]
+  },
+  {
+   "day": 57,
+   "date": "2026-12-21",
+   "weekday": "Mon",
+   "week": 9,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 58,
+   "date": "2026-12-22",
+   "weekday": "Tue",
+   "week": 9,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Financial Reporting Quality",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Financial Reporting Quality",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/reporting-quality"
+   ]
+  },
+  {
+   "day": 59,
+   "date": "2026-12-23",
+   "weekday": "Wed",
+   "week": 9,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 60,
+   "date": "2026-12-24",
+   "weekday": "Thu",
+   "week": 9,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Financial Statement Analysis: practice",
+   "minutes": 90,
+   "tasks": [
+    "Catch-up and practice questions on this week's Financial Statement Analysis modules",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/reporting-quality",
+    "fsa/analysis-techniques",
+    "fsa/fs-modeling"
+   ]
+  },
+  {
+   "day": 61,
+   "date": "2026-12-25",
+   "weekday": "Fri",
+   "week": 9,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fsa",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 62,
+   "date": "2026-12-26",
+   "weekday": "Sat",
+   "week": 9,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fsa",
+   "title": "Financial Analysis Techniques · Introduction to Financial Statement Modeling",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Financial Analysis Techniques",
+    "Learn: Introduction to Financial Statement Modeling",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fsa/analysis-techniques",
+    "fsa/fs-modeling"
+   ]
+  },
+  {
+   "day": 63,
+   "date": "2026-12-27",
+   "weekday": "Sun",
+   "week": 9,
+   "phase": 1,
+   "type": "test",
+   "topic": "fsa",
+   "title": "Financial Statement Analysis: topic test",
+   "minutes": 180,
+   "tasks": [
+    "Timed topic test at 90 seconds a question; aim for 70% or more",
+    "Below 70%? Spend one extra session on your error log before moving on",
+    "Re-read this week's error log",
+    "45 min review: Economics"
+   ],
+   "modules": [
+    "fsa/intro-fsa",
+    "fsa/income-statements",
+    "fsa/balance-sheets",
+    "fsa/cash-flows-1",
+    "fsa/cash-flows-2",
+    "fsa/inventories",
+    "fsa/long-term-assets",
+    "fsa/long-term-liabilities",
+    "fsa/income-taxes",
+    "fsa/reporting-quality",
+    "fsa/analysis-techniques",
+    "fsa/fs-modeling"
+   ]
+  },
+  {
+   "day": 64,
+   "date": "2026-12-28",
+   "weekday": "Mon",
+   "week": 10,
+   "phase": 1,
+   "type": "catchup",
+   "title": "Holiday week: catch up",
+   "minutes": 60,
+   "tasks": [
+    "Finish any lessons you skipped this year",
+    "Clear your error log: re-solve every miss"
+   ],
+   "modules": []
+  },
+  {
+   "day": 65,
+   "date": "2026-12-29",
+   "weekday": "Tue",
+   "week": 10,
+   "phase": 1,
+   "type": "skills",
+   "title": "Practical Skills Module",
+   "minutes": 90,
+   "tasks": [
+    "Start your Level I Practical Skills Module in the Learning Ecosystem (no result is released until it is done)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 66,
+   "date": "2026-12-30",
+   "weekday": "Wed",
+   "week": 10,
+   "phase": 1,
+   "type": "rest",
+   "title": "Rest day",
+   "minutes": 0,
+   "tasks": [
+    "Day off. Enjoy the holiday."
+   ],
+   "modules": []
+  },
+  {
+   "day": 67,
+   "date": "2026-12-31",
+   "weekday": "Thu",
+   "week": 10,
+   "phase": 1,
+   "type": "skills",
+   "title": "Practical Skills Module",
+   "minutes": 90,
+   "tasks": [
+    "Finish the Practical Skills Module"
+   ],
+   "modules": []
+  },
+  {
+   "day": 68,
+   "date": "2027-01-01",
+   "weekday": "Fri",
+   "week": 10,
+   "phase": 1,
+   "type": "rest",
+   "title": "Rest day",
+   "minutes": 0,
+   "tasks": [
+    "Day off."
+   ],
+   "modules": []
+  },
+  {
+   "day": 69,
+   "date": "2027-01-02",
+   "weekday": "Sat",
+   "week": 10,
+   "phase": 1,
+   "type": "review",
+   "title": "Mixed review",
+   "minutes": 120,
+   "tasks": [
+    "20–30 mixed questions across Quant, Economics and FSA",
+    "Update flashcards"
+   ],
+   "modules": []
+  },
+  {
+   "day": 70,
+   "date": "2027-01-03",
+   "weekday": "Sun",
+   "week": 10,
+   "phase": 1,
+   "type": "review",
+   "title": "Plan check",
+   "minutes": 45,
+   "tasks": [
+    "Are you on schedule? If more than two weeks behind by February, consider the August window"
+   ],
+   "modules": []
+  },
+  {
+   "day": 71,
+   "date": "2027-01-04",
+   "weekday": "Mon",
+   "week": 11,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "corp",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 72,
+   "date": "2027-01-05",
+   "weekday": "Tue",
+   "week": 11,
+   "phase": 1,
+   "type": "learn",
+   "topic": "corp",
+   "title": "Organizational Forms, Corporate Issuer Features, and Ownership",
+   "minutes": 90,
+   "tasks": [
+    "New topic: Corporate Issuers (6–9% of the exam, about 12 h)",
+    "Read the learning outcome statements first",
+    "Learn: Organizational Forms, Corporate Issuer Features, and Ownership",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "corp/organizational-forms"
+   ]
+  },
+  {
+   "day": 73,
+   "date": "2027-01-06",
+   "weekday": "Wed",
+   "week": 11,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "corp",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 74,
+   "date": "2027-01-07",
+   "weekday": "Thu",
+   "week": 11,
+   "phase": 1,
+   "type": "learn",
+   "topic": "corp",
+   "title": "Investors, Other Stakeholders and Corporate Governance · Working Capital and Liquidity",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Investors, Other Stakeholders and Corporate Governance",
+    "Learn: Working Capital and Liquidity",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "corp/stakeholders-governance",
+    "corp/working-capital"
+   ]
+  },
+  {
+   "day": 75,
+   "date": "2027-01-08",
+   "weekday": "Fri",
+   "week": 11,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "corp",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 76,
+   "date": "2027-01-09",
+   "weekday": "Sat",
+   "week": 11,
+   "phase": 1,
+   "type": "learn",
+   "topic": "corp",
+   "title": "Capital Investments and Capital Allocation · Capital Structure · Business Models",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Capital Investments and Capital Allocation",
+    "Learn: Capital Structure",
+    "Learn: Business Models",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "corp/capital-investments",
+    "corp/capital-structure",
+    "corp/business-models"
+   ]
+  },
+  {
+   "day": 77,
+   "date": "2027-01-10",
+   "weekday": "Sun",
+   "week": 11,
+   "phase": 1,
+   "type": "test",
+   "topic": "corp",
+   "title": "Corporate Issuers: topic test",
+   "minutes": 180,
+   "tasks": [
+    "Timed topic test at 90 seconds a question; aim for 70% or more",
+    "Below 70%? Spend one extra session on your error log before moving on",
+    "Re-read this week's error log",
+    "45 min review: Quantitative Methods"
+   ],
+   "modules": [
+    "corp/organizational-forms",
+    "corp/stakeholders-governance",
+    "corp/working-capital",
+    "corp/capital-investments",
+    "corp/capital-structure",
+    "corp/business-models"
+   ]
+  },
+  {
+   "day": 78,
+   "date": "2027-01-11",
+   "weekday": "Mon",
+   "week": 12,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "equity",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 79,
+   "date": "2027-01-12",
+   "weekday": "Tue",
+   "week": 12,
+   "phase": 1,
+   "type": "learn",
+   "topic": "equity",
+   "title": "Market Organization and Structure",
+   "minutes": 90,
+   "tasks": [
+    "New topic: Equity Investments (11–14% of the exam, about 26 h)",
+    "Read the learning outcome statements first",
+    "Learn: Market Organization and Structure",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "equity/market-organization"
+   ]
+  },
+  {
+   "day": 80,
+   "date": "2027-01-13",
+   "weekday": "Wed",
+   "week": 12,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "equity",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 81,
+   "date": "2027-01-14",
+   "weekday": "Thu",
+   "week": 12,
+   "phase": 1,
+   "type": "learn",
+   "topic": "equity",
+   "title": "Security Market Indexes",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Security Market Indexes",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "equity/market-indexes"
+   ]
+  },
+  {
+   "day": 82,
+   "date": "2027-01-15",
+   "weekday": "Fri",
+   "week": 12,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "equity",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 83,
+   "date": "2027-01-16",
+   "weekday": "Sat",
+   "week": 12,
+   "phase": 1,
+   "type": "learn",
+   "topic": "equity",
+   "title": "Market Efficiency · Overview of Equity Securities",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Market Efficiency",
+    "Learn: Overview of Equity Securities",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "equity/market-efficiency",
+    "equity/equity-securities"
+   ]
+  },
+  {
+   "day": 84,
+   "date": "2027-01-17",
+   "weekday": "Sun",
+   "week": 12,
+   "phase": 1,
+   "type": "practice",
+   "topic": "equity",
+   "title": "Equity Investments: practice and error log",
+   "minutes": 180,
+   "tasks": [
+    "Practice questions on this week's modules",
+    "Re-read this week's error log",
+    "15–20 mixed questions from older topics",
+    "45 min review: Corporate Issuers"
+   ],
+   "modules": [
+    "equity/market-organization",
+    "equity/market-indexes",
+    "equity/market-efficiency",
+    "equity/equity-securities"
+   ]
+  },
+  {
+   "day": 85,
+   "date": "2027-01-18",
+   "weekday": "Mon",
+   "week": 13,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "equity",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 86,
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "week": 13,
+   "phase": 1,
+   "type": "learn",
+   "topic": "equity",
+   "title": "Company Analysis: Past and Present",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Company Analysis: Past and Present",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "equity/company-analysis-past"
+   ]
+  },
+  {
+   "day": 87,
+   "date": "2027-01-20",
+   "weekday": "Wed",
+   "week": 13,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "equity",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 88,
+   "date": "2027-01-21",
+   "weekday": "Thu",
+   "week": 13,
+   "phase": 1,
+   "type": "learn",
+   "topic": "equity",
+   "title": "Industry and Competitive Analysis",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Industry and Competitive Analysis",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "equity/industry-analysis"
+   ]
+  },
+  {
+   "day": 89,
+   "date": "2027-01-22",
+   "weekday": "Fri",
+   "week": 13,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "equity",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 90,
+   "date": "2027-01-23",
+   "weekday": "Sat",
+   "week": 13,
+   "phase": 1,
+   "type": "learn",
+   "topic": "equity",
+   "title": "Company Analysis: Forecasting · Equity Valuation: Concepts and Basic Tools",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Company Analysis: Forecasting",
+    "Learn: Equity Valuation: Concepts and Basic Tools",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "equity/company-forecasting",
+    "equity/equity-valuation"
+   ]
+  },
+  {
+   "day": 91,
+   "date": "2027-01-24",
+   "weekday": "Sun",
+   "week": 13,
+   "phase": 1,
+   "type": "test",
+   "topic": "equity",
+   "title": "Equity Investments: topic test",
+   "minutes": 180,
+   "tasks": [
+    "Timed topic test at 90 seconds a question; aim for 70% or more",
+    "Below 70%? Spend one extra session on your error log before moving on",
+    "Re-read this week's error log",
+    "45 min review: Quantitative Methods"
+   ],
+   "modules": [
+    "equity/market-organization",
+    "equity/market-indexes",
+    "equity/market-efficiency",
+    "equity/equity-securities",
+    "equity/company-analysis-past",
+    "equity/industry-analysis",
+    "equity/company-forecasting",
+    "equity/equity-valuation"
+   ]
+  },
+  {
+   "day": 92,
+   "date": "2027-01-25",
+   "weekday": "Mon",
+   "week": 14,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fixed-income",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 93,
+   "date": "2027-01-26",
+   "weekday": "Tue",
+   "week": 14,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fixed-income",
+   "title": "Fixed-Income Instrument Features · Fixed-Income Cash Flows and Types",
+   "minutes": 90,
+   "tasks": [
+    "New topic: Fixed Income (11–14% of the exam, about 38 h)",
+    "Read the learning outcome statements first",
+    "Learn: Fixed-Income Instrument Features",
+    "Learn: Fixed-Income Cash Flows and Types",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fixed-income/instrument-features",
+    "fixed-income/cash-flows-and-types"
+   ]
+  },
+  {
+   "day": 94,
+   "date": "2027-01-27",
+   "weekday": "Wed",
+   "week": 14,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fixed-income",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 95,
+   "date": "2027-01-28",
+   "weekday": "Thu",
+   "week": 14,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fixed-income",
+   "title": "Fixed-Income Issuance and Trading",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Fixed-Income Issuance and Trading",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fixed-income/issuance-and-trading"
+   ]
+  },
+  {
+   "day": 96,
+   "date": "2027-01-29",
+   "weekday": "Fri",
+   "week": 14,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fixed-income",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 97,
+   "date": "2027-01-30",
+   "weekday": "Sat",
+   "week": 14,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fixed-income",
+   "title": "Fixed-Income Markets for Corporate Issuers · Fixed-Income Markets for Government Issuers · Bond Valuation: Prices and Yields",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Fixed-Income Markets for Corporate Issuers",
+    "Learn: Fixed-Income Markets for Government Issuers",
+    "Learn: Bond Valuation: Prices and Yields",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fixed-income/corporate-markets",
+    "fixed-income/government-markets",
+    "fixed-income/prices-and-yields"
+   ]
+  },
+  {
+   "day": 98,
+   "date": "2027-01-31",
+   "weekday": "Sun",
+   "week": 14,
+   "phase": 1,
+   "type": "practice",
+   "topic": "fixed-income",
+   "title": "Fixed Income: practice and error log",
+   "minutes": 180,
+   "tasks": [
+    "Practice questions on this week's modules",
+    "Re-read this week's error log",
+    "15–20 mixed questions from older topics",
+    "45 min review: Equity Investments"
+   ],
+   "modules": [
+    "fixed-income/instrument-features",
+    "fixed-income/cash-flows-and-types",
+    "fixed-income/issuance-and-trading",
+    "fixed-income/corporate-markets",
+    "fixed-income/government-markets",
+    "fixed-income/prices-and-yields"
+   ]
+  },
+  {
+   "day": 99,
+   "date": "2027-02-01",
+   "weekday": "Mon",
+   "week": 15,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fixed-income",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 100,
+   "date": "2027-02-02",
+   "weekday": "Tue",
+   "week": 15,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fixed-income",
+   "title": "Yield and Yield Spread Measures for Fixed-Rate Bonds · Yield and Yield Spread Measures for Floating-Rate Instruments",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "Learn: Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fixed-income/fixed-rate-yields",
+    "fixed-income/floating-rate-yields"
+   ]
+  },
+  {
+   "day": 101,
+   "date": "2027-02-03",
+   "weekday": "Wed",
+   "week": 15,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fixed-income",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 102,
+   "date": "2027-02-04",
+   "weekday": "Thu",
+   "week": 15,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fixed-income",
+   "title": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fixed-income/term-structure"
+   ]
+  },
+  {
+   "day": 103,
+   "date": "2027-02-05",
+   "weekday": "Fri",
+   "week": 15,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fixed-income",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 104,
+   "date": "2027-02-06",
+   "weekday": "Sat",
+   "week": 15,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fixed-income",
+   "title": "Interest Rate Risk and Return · Yield-Based Bond Duration Measures and Properties · Yield-Based Bond Convexity and Portfolio Properties · Curve-Based and Empirical Fixed-Income Risk Measures",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Interest Rate Risk and Return",
+    "Learn: Yield-Based Bond Duration Measures and Properties",
+    "Learn: Yield-Based Bond Convexity and Portfolio Properties",
+    "Learn: Curve-Based and Empirical Fixed-Income Risk Measures",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fixed-income/interest-rate-risk",
+    "fixed-income/duration",
+    "fixed-income/convexity",
+    "fixed-income/curve-based-risk"
+   ]
+  },
+  {
+   "day": 105,
+   "date": "2027-02-07",
+   "weekday": "Sun",
+   "week": 15,
+   "phase": 1,
+   "type": "practice",
+   "topic": "fixed-income",
+   "title": "Fixed Income: practice and error log",
+   "minutes": 180,
+   "tasks": [
+    "Practice questions on this week's modules",
+    "Re-read this week's error log",
+    "15–20 mixed questions from older topics",
+    "45 min review: Quantitative Methods"
+   ],
+   "modules": [
+    "fixed-income/fixed-rate-yields",
+    "fixed-income/floating-rate-yields",
+    "fixed-income/term-structure",
+    "fixed-income/interest-rate-risk",
+    "fixed-income/duration",
+    "fixed-income/convexity",
+    "fixed-income/curve-based-risk"
+   ]
+  },
+  {
+   "day": 106,
+   "date": "2027-02-08",
+   "weekday": "Mon",
+   "week": 16,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fixed-income",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 107,
+   "date": "2027-02-09",
+   "weekday": "Tue",
+   "week": 16,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fixed-income",
+   "title": "Credit Risk",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Credit Risk",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fixed-income/credit-risk"
+   ]
+  },
+  {
+   "day": 108,
+   "date": "2027-02-10",
+   "weekday": "Wed",
+   "week": 16,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fixed-income",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 109,
+   "date": "2027-02-11",
+   "weekday": "Thu",
+   "week": 16,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fixed-income",
+   "title": "Credit Analysis for Government Issuers · Credit Analysis for Corporate Issuers",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Credit Analysis for Government Issuers",
+    "Learn: Credit Analysis for Corporate Issuers",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fixed-income/credit-government",
+    "fixed-income/credit-corporate"
+   ]
+  },
+  {
+   "day": 110,
+   "date": "2027-02-12",
+   "weekday": "Fri",
+   "week": 16,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "fixed-income",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 111,
+   "date": "2027-02-13",
+   "weekday": "Sat",
+   "week": 16,
+   "phase": 1,
+   "type": "learn",
+   "topic": "fixed-income",
+   "title": "Fixed-Income Securitization · Asset-Backed Security (ABS) Instrument and Market Features · Mortgage-Backed Security (MBS) Instrument and Market Features",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Fixed-Income Securitization",
+    "Learn: Asset-Backed Security (ABS) Instrument and Market Features",
+    "Learn: Mortgage-Backed Security (MBS) Instrument and Market Features",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "fixed-income/securitization",
+    "fixed-income/abs",
+    "fixed-income/mbs"
+   ]
+  },
+  {
+   "day": 112,
+   "date": "2027-02-14",
+   "weekday": "Sun",
+   "week": 16,
+   "phase": 1,
+   "type": "test",
+   "topic": "fixed-income",
+   "title": "Fixed Income: topic test",
+   "minutes": 180,
+   "tasks": [
+    "Timed topic test at 90 seconds a question; aim for 70% or more",
+    "Below 70%? Spend one extra session on your error log before moving on",
+    "Re-read this week's error log",
+    "45 min review: Economics"
+   ],
+   "modules": [
+    "fixed-income/instrument-features",
+    "fixed-income/cash-flows-and-types",
+    "fixed-income/issuance-and-trading",
+    "fixed-income/corporate-markets",
+    "fixed-income/government-markets",
+    "fixed-income/prices-and-yields",
+    "fixed-income/fixed-rate-yields",
+    "fixed-income/floating-rate-yields",
+    "fixed-income/term-structure",
+    "fixed-income/interest-rate-risk",
+    "fixed-income/duration",
+    "fixed-income/convexity",
+    "fixed-income/curve-based-risk",
+    "fixed-income/credit-risk",
+    "fixed-income/credit-government",
+    "fixed-income/credit-corporate",
+    "fixed-income/securitization",
+    "fixed-income/abs",
+    "fixed-income/mbs"
+   ]
+  },
+  {
+   "day": 113,
+   "date": "2027-02-15",
+   "weekday": "Mon",
+   "week": 17,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "derivatives",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 114,
+   "date": "2027-02-16",
+   "weekday": "Tue",
+   "week": 17,
+   "phase": 1,
+   "type": "learn",
+   "topic": "derivatives",
+   "title": "Derivative Instrument and Derivative Market Features",
+   "minutes": 90,
+   "tasks": [
+    "New topic: Derivatives and Risk Management (5–8% of the exam, about 24 h)",
+    "Read the learning outcome statements first",
+    "Learn: Derivative Instrument and Derivative Market Features",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "derivatives/derivative-markets"
+   ]
+  },
+  {
+   "day": 115,
+   "date": "2027-02-17",
+   "weekday": "Wed",
+   "week": 17,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "derivatives",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 116,
+   "date": "2027-02-18",
+   "weekday": "Thu",
+   "week": 17,
+   "phase": 1,
+   "type": "learn",
+   "topic": "derivatives",
+   "title": "Forward Commitment and Contingent Claim Features and Instruments",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Forward Commitment and Contingent Claim Features and Instruments",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "derivatives/forwards-and-contingent-claims"
+   ]
+  },
+  {
+   "day": 117,
+   "date": "2027-02-19",
+   "weekday": "Fri",
+   "week": 17,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "derivatives",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 118,
+   "date": "2027-02-20",
+   "weekday": "Sat",
+   "week": 17,
+   "phase": 1,
+   "type": "learn",
+   "topic": "derivatives",
+   "title": "Derivative Benefits, Risks, and Issuer and Investor Uses · Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives · Pricing and Valuation of Forward Contracts",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Derivative Benefits, Risks, and Issuer and Investor Uses",
+    "Learn: Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+    "Learn: Pricing and Valuation of Forward Contracts",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "derivatives/derivative-uses",
+    "derivatives/arbitrage-cost-of-carry",
+    "derivatives/forward-pricing"
+   ]
+  },
+  {
+   "day": 119,
+   "date": "2027-02-21",
+   "weekday": "Sun",
+   "week": 17,
+   "phase": 1,
+   "type": "practice",
+   "topic": "derivatives",
+   "title": "Derivatives and Risk Management: practice and error log",
+   "minutes": 180,
+   "tasks": [
+    "Practice questions on this week's modules",
+    "Re-read this week's error log",
+    "15–20 mixed questions from older topics",
+    "45 min review: Quantitative Methods"
+   ],
+   "modules": [
+    "derivatives/derivative-markets",
+    "derivatives/forwards-and-contingent-claims",
+    "derivatives/derivative-uses",
+    "derivatives/arbitrage-cost-of-carry",
+    "derivatives/forward-pricing"
+   ]
+  },
+  {
+   "day": 120,
+   "date": "2027-02-22",
+   "weekday": "Mon",
+   "week": 18,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "derivatives",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 121,
+   "date": "2027-02-23",
+   "weekday": "Tue",
+   "week": 18,
+   "phase": 1,
+   "type": "learn",
+   "topic": "derivatives",
+   "title": "Pricing and Valuation of Futures Contracts",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Pricing and Valuation of Futures Contracts",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "derivatives/futures-pricing"
+   ]
+  },
+  {
+   "day": 122,
+   "date": "2027-02-24",
+   "weekday": "Wed",
+   "week": 18,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "derivatives",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 123,
+   "date": "2027-02-25",
+   "weekday": "Thu",
+   "week": 18,
+   "phase": 1,
+   "type": "learn",
+   "topic": "derivatives",
+   "title": "Pricing and Valuation of Interest Rate Swaps and Other Swaps",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Pricing and Valuation of Interest Rate Swaps and Other Swaps",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "derivatives/swap-pricing"
+   ]
+  },
+  {
+   "day": 124,
+   "date": "2027-02-26",
+   "weekday": "Fri",
+   "week": 18,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "derivatives",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 125,
+   "date": "2027-02-27",
+   "weekday": "Sat",
+   "week": 18,
+   "phase": 1,
+   "type": "learn",
+   "topic": "derivatives",
+   "title": "Pricing and Valuation of Options · Option Replication Using Put–Call Parity · Valuing a Derivative Using a One-Period Binomial Model",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Pricing and Valuation of Options",
+    "Learn: Option Replication Using Put–Call Parity",
+    "Learn: Valuing a Derivative Using a One-Period Binomial Model",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "derivatives/option-pricing",
+    "derivatives/put-call-parity",
+    "derivatives/binomial-model"
+   ]
+  },
+  {
+   "day": 126,
+   "date": "2027-02-28",
+   "weekday": "Sun",
+   "week": 18,
+   "phase": 1,
+   "type": "test",
+   "topic": "derivatives",
+   "title": "Derivatives and Risk Management: topic test",
+   "minutes": 180,
+   "tasks": [
+    "Timed topic test at 90 seconds a question; aim for 70% or more",
+    "Below 70%? Spend one extra session on your error log before moving on",
+    "Re-read this week's error log",
+    "45 min review: Economics"
+   ],
+   "modules": [
+    "derivatives/derivative-markets",
+    "derivatives/forwards-and-contingent-claims",
+    "derivatives/derivative-uses",
+    "derivatives/arbitrage-cost-of-carry",
+    "derivatives/forward-pricing",
+    "derivatives/futures-pricing",
+    "derivatives/swap-pricing",
+    "derivatives/option-pricing",
+    "derivatives/put-call-parity",
+    "derivatives/binomial-model"
+   ]
+  },
+  {
+   "day": 127,
+   "date": "2027-03-01",
+   "weekday": "Mon",
+   "week": 19,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "alternatives",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 128,
+   "date": "2027-03-02",
+   "weekday": "Tue",
+   "week": 19,
+   "phase": 1,
+   "type": "learn",
+   "topic": "alternatives",
+   "title": "Alternative Investment Features, Methods, and Structures · Alternative Investment Performance and Returns",
+   "minutes": 90,
+   "tasks": [
+    "New topic: Alternative Investments (7–10% of the exam, about 12 h)",
+    "Read the learning outcome statements first",
+    "Learn: Alternative Investment Features, Methods, and Structures",
+    "Learn: Alternative Investment Performance and Returns",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "alternatives/alt-features",
+    "alternatives/alt-performance"
+   ]
+  },
+  {
+   "day": 129,
+   "date": "2027-03-03",
+   "weekday": "Wed",
+   "week": 19,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "alternatives",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 130,
+   "date": "2027-03-04",
+   "weekday": "Thu",
+   "week": 19,
+   "phase": 1,
+   "type": "learn",
+   "topic": "alternatives",
+   "title": "Investments in Private Capital: Equity and Debt",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Investments in Private Capital: Equity and Debt",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "alternatives/private-capital"
+   ]
+  },
+  {
+   "day": 131,
+   "date": "2027-03-05",
+   "weekday": "Fri",
+   "week": 19,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "alternatives",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 132,
+   "date": "2027-03-06",
+   "weekday": "Sat",
+   "week": 19,
+   "phase": 1,
+   "type": "learn",
+   "topic": "alternatives",
+   "title": "Real Estate and Infrastructure · Natural Resources · Hedge Funds · Introduction to Digital Assets",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Real Estate and Infrastructure",
+    "Learn: Natural Resources",
+    "Learn: Hedge Funds",
+    "Learn: Introduction to Digital Assets",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "alternatives/real-estate-infrastructure",
+    "alternatives/natural-resources",
+    "alternatives/hedge-funds",
+    "alternatives/digital-assets"
+   ]
+  },
+  {
+   "day": 133,
+   "date": "2027-03-07",
+   "weekday": "Sun",
+   "week": 19,
+   "phase": 1,
+   "type": "test",
+   "topic": "alternatives",
+   "title": "Alternative Investments: topic test",
+   "minutes": 180,
+   "tasks": [
+    "Timed topic test at 90 seconds a question; aim for 70% or more",
+    "Below 70%? Spend one extra session on your error log before moving on",
+    "Re-read this week's error log",
+    "45 min review: Quantitative Methods"
+   ],
+   "modules": [
+    "alternatives/alt-features",
+    "alternatives/alt-performance",
+    "alternatives/private-capital",
+    "alternatives/real-estate-infrastructure",
+    "alternatives/natural-resources",
+    "alternatives/hedge-funds",
+    "alternatives/digital-assets"
+   ]
+  },
+  {
+   "day": 134,
+   "date": "2027-03-08",
+   "weekday": "Mon",
+   "week": 20,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "portfolio",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 135,
+   "date": "2027-03-09",
+   "weekday": "Tue",
+   "week": 20,
+   "phase": 1,
+   "type": "learn",
+   "topic": "portfolio",
+   "title": "Portfolio Management: An Overview",
+   "minutes": 90,
+   "tasks": [
+    "New topic: Portfolio Construction (8–12% of the exam, about 12 h)",
+    "Read the learning outcome statements first",
+    "Learn: Portfolio Management: An Overview",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "portfolio/pm-overview"
+   ]
+  },
+  {
+   "day": 136,
+   "date": "2027-03-10",
+   "weekday": "Wed",
+   "week": 20,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "portfolio",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 137,
+   "date": "2027-03-11",
+   "weekday": "Thu",
+   "week": 20,
+   "phase": 1,
+   "type": "learn",
+   "topic": "portfolio",
+   "title": "Portfolio Risk and Return: Part I · Portfolio Risk and Return: Part II (CAPM)",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Portfolio Risk and Return: Part I",
+    "Learn: Portfolio Risk and Return: Part II (CAPM)",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "portfolio/risk-return-1",
+    "portfolio/risk-return-2"
+   ]
+  },
+  {
+   "day": 138,
+   "date": "2027-03-12",
+   "weekday": "Fri",
+   "week": 20,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "portfolio",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 139,
+   "date": "2027-03-13",
+   "weekday": "Sat",
+   "week": 20,
+   "phase": 1,
+   "type": "learn",
+   "topic": "portfolio",
+   "title": "Basics of Portfolio Planning and Construction · The Behavioral Biases of Individuals · Introduction to Risk Management",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Basics of Portfolio Planning and Construction",
+    "Learn: The Behavioral Biases of Individuals",
+    "Learn: Introduction to Risk Management",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "portfolio/portfolio-planning",
+    "portfolio/behavioral-biases",
+    "portfolio/risk-management"
+   ]
+  },
+  {
+   "day": 140,
+   "date": "2027-03-14",
+   "weekday": "Sun",
+   "week": 20,
+   "phase": 1,
+   "type": "test",
+   "topic": "portfolio",
+   "title": "Portfolio Construction: topic test",
+   "minutes": 180,
+   "tasks": [
+    "Timed topic test at 90 seconds a question; aim for 70% or more",
+    "Below 70%? Spend one extra session on your error log before moving on",
+    "Re-read this week's error log",
+    "45 min review: Alternative Investments"
+   ],
+   "modules": [
+    "portfolio/pm-overview",
+    "portfolio/risk-return-1",
+    "portfolio/risk-return-2",
+    "portfolio/portfolio-planning",
+    "portfolio/behavioral-biases",
+    "portfolio/risk-management"
+   ]
+  },
+  {
+   "day": 141,
+   "date": "2027-03-15",
+   "weekday": "Mon",
+   "week": 21,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "ethics",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 142,
+   "date": "2027-03-16",
+   "weekday": "Tue",
+   "week": 21,
+   "phase": 1,
+   "type": "learn",
+   "topic": "ethics",
+   "title": "Ethics and Trust in the Investment Profession",
+   "minutes": 90,
+   "tasks": [
+    "New topic: Ethical and Professional Standards (10–15% of the exam, about 24 h)",
+    "Read the learning outcome statements first",
+    "Learn: Ethics and Trust in the Investment Profession",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust"
+   ]
+  },
+  {
+   "day": 143,
+   "date": "2027-03-17",
+   "weekday": "Wed",
+   "week": 21,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "ethics",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 144,
+   "date": "2027-03-18",
+   "weekday": "Thu",
+   "week": 21,
+   "phase": 1,
+   "type": "learn",
+   "topic": "ethics",
+   "title": "Code of Ethics and Standards of Professional Conduct · Standard I: Professionalism",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Code of Ethics and Standards of Professional Conduct",
+    "Learn: Standard I: Professionalism",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "ethics/code-and-standards",
+    "ethics/standard-1"
+   ]
+  },
+  {
+   "day": 145,
+   "date": "2027-03-19",
+   "weekday": "Fri",
+   "week": 21,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "ethics",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 146,
+   "date": "2027-03-20",
+   "weekday": "Sat",
+   "week": 21,
+   "phase": 1,
+   "type": "learn",
+   "topic": "ethics",
+   "title": "Standard II: Integrity of Capital Markets · Standard III: Duties to Clients",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Standard II: Integrity of Capital Markets",
+    "Learn: Standard III: Duties to Clients",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "ethics/standard-2",
+    "ethics/standard-3"
+   ]
+  },
+  {
+   "day": 147,
+   "date": "2027-03-21",
+   "weekday": "Sun",
+   "week": 21,
+   "phase": 1,
+   "type": "practice",
+   "topic": "ethics",
+   "title": "Ethical and Professional Standards: practice and error log",
+   "minutes": 180,
+   "tasks": [
+    "Practice questions on this week's modules",
+    "Re-read this week's error log",
+    "15–20 mixed questions from older topics",
+    "45 min review: Alternative Investments"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3"
+   ]
+  },
+  {
+   "day": 148,
+   "date": "2027-03-22",
+   "weekday": "Mon",
+   "week": 22,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "ethics",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 149,
+   "date": "2027-03-23",
+   "weekday": "Tue",
+   "week": 22,
+   "phase": 1,
+   "type": "learn",
+   "topic": "ethics",
+   "title": "Standard IV: Duties to Employers · Standard V: Investment Analysis, Recommendations, and Actions",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Standard IV: Duties to Employers",
+    "Learn: Standard V: Investment Analysis, Recommendations, and Actions",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "ethics/standard-4",
+    "ethics/standard-5"
+   ]
+  },
+  {
+   "day": 150,
+   "date": "2027-03-24",
+   "weekday": "Wed",
+   "week": 22,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "ethics",
+   "title": "Flashcards and formulas",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)"
+   ],
+   "modules": []
+  },
+  {
+   "day": 151,
+   "date": "2027-03-25",
+   "weekday": "Thu",
+   "week": 22,
+   "phase": 1,
+   "type": "learn",
+   "topic": "ethics",
+   "title": "Standard VI: Conflicts of Interest",
+   "minutes": 90,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Standard VI: Conflicts of Interest",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "ethics/standard-6"
+   ]
+  },
+  {
+   "day": 152,
+   "date": "2027-03-26",
+   "weekday": "Fri",
+   "week": 22,
+   "phase": 1,
+   "type": "flashcards",
+   "topic": "ethics",
+   "title": "Flashcards, evening off",
+   "minutes": 30,
+   "tasks": [
+    "30 min on your commute or at lunch: flashcards and formula review (Anki)",
+    "Keep this evening fully off"
+   ],
+   "modules": []
+  },
+  {
+   "day": 153,
+   "date": "2027-03-27",
+   "weekday": "Sat",
+   "week": 22,
+   "phase": 1,
+   "type": "learn",
+   "topic": "ethics",
+   "title": "Standard VII: Responsibilities as a CFA Member or Candidate · Introduction to the Global Investment Performance Standards (GIPS) · Ethics Application: Case Practice",
+   "minutes": 240,
+   "tasks": [
+    "Read the learning outcome statements first",
+    "Learn: Standard VII: Responsibilities as a CFA Member or Candidate",
+    "Learn: Introduction to the Global Investment Performance Standards (GIPS)",
+    "Learn: Ethics Application: Case Practice",
+    "Same-day practice: end-of-module questions; log every miss",
+    "Make 3–5 flashcards for new definitions and formulas"
+   ],
+   "modules": [
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 154,
+   "date": "2027-03-28",
+   "weekday": "Sun",
+   "week": 22,
+   "phase": 1,
+   "type": "test",
+   "topic": "ethics",
+   "title": "Ethical and Professional Standards: topic test",
+   "minutes": 180,
+   "tasks": [
+    "Timed topic test at 90 seconds a question; aim for 70% or more",
+    "Below 70%? Spend one extra session on your error log before moving on",
+    "Re-read this week's error log",
+    "45 min review: Portfolio Construction"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3",
+    "ethics/standard-4",
+    "ethics/standard-5",
+    "ethics/standard-6",
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 155,
+   "date": "2027-03-29",
+   "weekday": "Mon",
+   "week": 23,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "quant",
+   "title": "Review: Quantitative Methods",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "quant/rates-and-returns",
+    "quant/time-value-of-money",
+    "quant/statistical-measures",
+    "quant/probability-trees",
+    "quant/portfolio-mathematics",
+    "quant/simulation-methods",
+    "quant/estimation-and-inference",
+    "quant/hypothesis-testing",
+    "quant/tests-of-independence",
+    "quant/simple-linear-regression",
+    "quant/big-data-techniques"
+   ]
+  },
+  {
+   "day": 156,
+   "date": "2027-03-30",
+   "weekday": "Tue",
+   "week": 23,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "econ",
+   "title": "Review: Economics",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "econ/market-structures",
+    "econ/business-cycles",
+    "econ/fiscal-policy",
+    "econ/monetary-policy",
+    "econ/geopolitics",
+    "econ/international-trade",
+    "econ/capital-flows-fx",
+    "econ/exchange-rate-calculations"
+   ]
+  },
+  {
+   "day": 157,
+   "date": "2027-03-31",
+   "weekday": "Wed",
+   "week": 23,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "fsa",
+   "title": "Review: Financial Statement Analysis",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "fsa/intro-fsa",
+    "fsa/income-statements",
+    "fsa/balance-sheets",
+    "fsa/cash-flows-1",
+    "fsa/cash-flows-2",
+    "fsa/inventories",
+    "fsa/long-term-assets",
+    "fsa/long-term-liabilities",
+    "fsa/income-taxes",
+    "fsa/reporting-quality",
+    "fsa/analysis-techniques",
+    "fsa/fs-modeling"
+   ]
+  },
+  {
+   "day": 158,
+   "date": "2027-04-01",
+   "weekday": "Thu",
+   "week": 23,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "fsa",
+   "title": "Review: Financial Statement Analysis",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "fsa/intro-fsa",
+    "fsa/income-statements",
+    "fsa/balance-sheets",
+    "fsa/cash-flows-1",
+    "fsa/cash-flows-2",
+    "fsa/inventories",
+    "fsa/long-term-assets",
+    "fsa/long-term-liabilities",
+    "fsa/income-taxes",
+    "fsa/reporting-quality",
+    "fsa/analysis-techniques",
+    "fsa/fs-modeling"
+   ]
+  },
+  {
+   "day": 159,
+   "date": "2027-04-02",
+   "weekday": "Fri",
+   "week": 23,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "corp",
+   "title": "Review: Corporate Issuers",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "corp/organizational-forms",
+    "corp/stakeholders-governance",
+    "corp/working-capital",
+    "corp/capital-investments",
+    "corp/capital-structure",
+    "corp/business-models"
+   ]
+  },
+  {
+   "day": 160,
+   "date": "2027-04-03",
+   "weekday": "Sat",
+   "week": 23,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "equity",
+   "title": "Review: Equity Investments",
+   "minutes": 240,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "equity/market-organization",
+    "equity/market-indexes",
+    "equity/market-efficiency",
+    "equity/equity-securities",
+    "equity/company-analysis-past",
+    "equity/industry-analysis",
+    "equity/company-forecasting",
+    "equity/equity-valuation"
+   ]
+  },
+  {
+   "day": 161,
+   "date": "2027-04-04",
+   "weekday": "Sun",
+   "week": 23,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "fixed-income",
+   "title": "Review: Fixed Income",
+   "minutes": 240,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "fixed-income/instrument-features",
+    "fixed-income/cash-flows-and-types",
+    "fixed-income/issuance-and-trading",
+    "fixed-income/corporate-markets",
+    "fixed-income/government-markets",
+    "fixed-income/prices-and-yields",
+    "fixed-income/fixed-rate-yields",
+    "fixed-income/floating-rate-yields",
+    "fixed-income/term-structure",
+    "fixed-income/interest-rate-risk",
+    "fixed-income/duration",
+    "fixed-income/convexity",
+    "fixed-income/curve-based-risk",
+    "fixed-income/credit-risk",
+    "fixed-income/credit-government",
+    "fixed-income/credit-corporate",
+    "fixed-income/securitization",
+    "fixed-income/abs",
+    "fixed-income/mbs"
+   ]
+  },
+  {
+   "day": 162,
+   "date": "2027-04-05",
+   "weekday": "Mon",
+   "week": 24,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "fixed-income",
+   "title": "Review: Fixed Income",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "fixed-income/instrument-features",
+    "fixed-income/cash-flows-and-types",
+    "fixed-income/issuance-and-trading",
+    "fixed-income/corporate-markets",
+    "fixed-income/government-markets",
+    "fixed-income/prices-and-yields",
+    "fixed-income/fixed-rate-yields",
+    "fixed-income/floating-rate-yields",
+    "fixed-income/term-structure",
+    "fixed-income/interest-rate-risk",
+    "fixed-income/duration",
+    "fixed-income/convexity",
+    "fixed-income/curve-based-risk",
+    "fixed-income/credit-risk",
+    "fixed-income/credit-government",
+    "fixed-income/credit-corporate",
+    "fixed-income/securitization",
+    "fixed-income/abs",
+    "fixed-income/mbs"
+   ]
+  },
+  {
+   "day": 163,
+   "date": "2027-04-06",
+   "weekday": "Tue",
+   "week": 24,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "derivatives",
+   "title": "Review: Derivatives and Risk Management",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "derivatives/derivative-markets",
+    "derivatives/forwards-and-contingent-claims",
+    "derivatives/derivative-uses",
+    "derivatives/arbitrage-cost-of-carry",
+    "derivatives/forward-pricing",
+    "derivatives/futures-pricing",
+    "derivatives/swap-pricing",
+    "derivatives/option-pricing",
+    "derivatives/put-call-parity",
+    "derivatives/binomial-model"
+   ]
+  },
+  {
+   "day": 164,
+   "date": "2027-04-07",
+   "weekday": "Wed",
+   "week": 24,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "alternatives",
+   "title": "Review: Alternative Investments",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "alternatives/alt-features",
+    "alternatives/alt-performance",
+    "alternatives/private-capital",
+    "alternatives/real-estate-infrastructure",
+    "alternatives/natural-resources",
+    "alternatives/hedge-funds",
+    "alternatives/digital-assets"
+   ]
+  },
+  {
+   "day": 165,
+   "date": "2027-04-08",
+   "weekday": "Thu",
+   "week": 24,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "portfolio",
+   "title": "Review: Portfolio Construction",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "portfolio/pm-overview",
+    "portfolio/risk-return-1",
+    "portfolio/risk-return-2",
+    "portfolio/portfolio-planning",
+    "portfolio/behavioral-biases",
+    "portfolio/risk-management"
+   ]
+  },
+  {
+   "day": 166,
+   "date": "2027-04-09",
+   "weekday": "Fri",
+   "week": 24,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "ethics",
+   "title": "Review: Ethical and Professional Standards",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3",
+    "ethics/standard-4",
+    "ethics/standard-5",
+    "ethics/standard-6",
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 167,
+   "date": "2027-04-10",
+   "weekday": "Sat",
+   "week": 24,
+   "phase": 2,
+   "type": "mock",
+   "title": "Mock exam 1",
+   "minutes": 300,
+   "tasks": [
+    "Same start time as your exam appointment",
+    "Two 135-minute sessions, 90 questions each, calculator only",
+    "Session 1: Ethics, Quant, Economics, FSA, Corporate Issuers",
+    "Session 2: Equity, Fixed Income, Derivatives, Alternatives, Portfolio"
+   ],
+   "modules": []
+  },
+  {
+   "day": 168,
+   "date": "2027-04-11",
+   "weekday": "Sun",
+   "week": 24,
+   "phase": 2,
+   "type": "mock-review",
+   "title": "Review mock 1",
+   "minutes": 240,
+   "tasks": [
+    "Review the mock for as long as it took to sit",
+    "Every miss goes into the error log",
+    "Score each topic: under 60% gets a focused session this week"
+   ],
+   "modules": []
+  },
+  {
+   "day": 169,
+   "date": "2027-04-12",
+   "weekday": "Mon",
+   "week": 25,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "ethics",
+   "title": "Review: Ethical and Professional Standards",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3",
+    "ethics/standard-4",
+    "ethics/standard-5",
+    "ethics/standard-6",
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 170,
+   "date": "2027-04-13",
+   "weekday": "Tue",
+   "week": 25,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "fsa",
+   "title": "Review: Financial Statement Analysis",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "fsa/intro-fsa",
+    "fsa/income-statements",
+    "fsa/balance-sheets",
+    "fsa/cash-flows-1",
+    "fsa/cash-flows-2",
+    "fsa/inventories",
+    "fsa/long-term-assets",
+    "fsa/long-term-liabilities",
+    "fsa/income-taxes",
+    "fsa/reporting-quality",
+    "fsa/analysis-techniques",
+    "fsa/fs-modeling"
+   ]
+  },
+  {
+   "day": 171,
+   "date": "2027-04-14",
+   "weekday": "Wed",
+   "week": 25,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "fixed-income",
+   "title": "Review: Fixed Income",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "fixed-income/instrument-features",
+    "fixed-income/cash-flows-and-types",
+    "fixed-income/issuance-and-trading",
+    "fixed-income/corporate-markets",
+    "fixed-income/government-markets",
+    "fixed-income/prices-and-yields",
+    "fixed-income/fixed-rate-yields",
+    "fixed-income/floating-rate-yields",
+    "fixed-income/term-structure",
+    "fixed-income/interest-rate-risk",
+    "fixed-income/duration",
+    "fixed-income/convexity",
+    "fixed-income/curve-based-risk",
+    "fixed-income/credit-risk",
+    "fixed-income/credit-government",
+    "fixed-income/credit-corporate",
+    "fixed-income/securitization",
+    "fixed-income/abs",
+    "fixed-income/mbs"
+   ]
+  },
+  {
+   "day": 172,
+   "date": "2027-04-15",
+   "weekday": "Thu",
+   "week": 25,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "ethics",
+   "title": "Review: Ethical and Professional Standards",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3",
+    "ethics/standard-4",
+    "ethics/standard-5",
+    "ethics/standard-6",
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 173,
+   "date": "2027-04-16",
+   "weekday": "Fri",
+   "week": 25,
+   "phase": 2,
+   "type": "review-topic",
+   "topic": "quant",
+   "title": "Review: Quantitative Methods",
+   "minutes": 120,
+   "tasks": [
+    "Redo the question bank for this topic, weakest areas first",
+    "Build or update its one-page summary",
+    "Re-read this topic's error log entries and your notes"
+   ],
+   "modules": [
+    "quant/rates-and-returns",
+    "quant/time-value-of-money",
+    "quant/statistical-measures",
+    "quant/probability-trees",
+    "quant/portfolio-mathematics",
+    "quant/simulation-methods",
+    "quant/estimation-and-inference",
+    "quant/hypothesis-testing",
+    "quant/tests-of-independence",
+    "quant/simple-linear-regression",
+    "quant/big-data-techniques"
+   ]
+  },
+  {
+   "day": 174,
+   "date": "2027-04-17",
+   "weekday": "Sat",
+   "week": 25,
+   "phase": 2,
+   "type": "mock",
+   "title": "Mock exam 2",
+   "minutes": 300,
+   "tasks": [
+    "Same start time as your exam appointment",
+    "Two 135-minute sessions, 90 questions each, calculator only",
+    "Session 1: Ethics, Quant, Economics, FSA, Corporate Issuers",
+    "Session 2: Equity, Fixed Income, Derivatives, Alternatives, Portfolio"
+   ],
+   "modules": []
+  },
+  {
+   "day": 175,
+   "date": "2027-04-18",
+   "weekday": "Sun",
+   "week": 25,
+   "phase": 2,
+   "type": "mock-review",
+   "title": "Review mock 2",
+   "minutes": 240,
+   "tasks": [
+    "Review the mock for as long as it took to sit",
+    "Every miss goes into the error log",
+    "Score each topic: under 60% gets a focused session this week"
+   ],
+   "modules": []
+  },
+  {
+   "day": 176,
+   "date": "2027-04-19",
+   "weekday": "Mon",
+   "week": 26,
+   "phase": 3,
+   "type": "focus",
+   "title": "Fix what the mocks exposed",
+   "minutes": 120,
+   "tasks": [
+    "Focused session on your weakest mock topic",
+    "20 min formulas",
+    "20 min Ethics",
+    "Mixed questions; aim for 70%+"
+   ],
+   "modules": []
+  },
+  {
+   "day": 177,
+   "date": "2027-04-20",
+   "weekday": "Tue",
+   "week": 26,
+   "phase": 3,
+   "type": "focus",
+   "title": "Fix what the mocks exposed",
+   "minutes": 120,
+   "tasks": [
+    "Focused session on your weakest mock topic",
+    "20 min formulas",
+    "20 min Ethics",
+    "Mixed questions; aim for 70%+"
+   ],
+   "modules": []
+  },
+  {
+   "day": 178,
+   "date": "2027-04-21",
+   "weekday": "Wed",
+   "week": 26,
+   "phase": 3,
+   "type": "focus",
+   "title": "Fix what the mocks exposed",
+   "minutes": 120,
+   "tasks": [
+    "Focused session on your weakest mock topic",
+    "20 min formulas",
+    "20 min Ethics",
+    "Mixed questions; aim for 70%+"
+   ],
+   "modules": []
+  },
+  {
+   "day": 179,
+   "date": "2027-04-22",
+   "weekday": "Thu",
+   "week": 26,
+   "phase": 3,
+   "type": "focus",
+   "title": "Fix what the mocks exposed",
+   "minutes": 120,
+   "tasks": [
+    "Focused session on your weakest mock topic",
+    "20 min formulas",
+    "20 min Ethics",
+    "Mixed questions; aim for 70%+"
+   ],
+   "modules": []
+  },
+  {
+   "day": 180,
+   "date": "2027-04-23",
+   "weekday": "Fri",
+   "week": 26,
+   "phase": 3,
+   "type": "focus",
+   "title": "Fix what the mocks exposed",
+   "minutes": 120,
+   "tasks": [
+    "Focused session on your weakest mock topic",
+    "20 min formulas",
+    "20 min Ethics",
+    "Mixed questions; aim for 70%+"
+   ],
+   "modules": []
+  },
+  {
+   "day": 181,
+   "date": "2027-04-24",
+   "weekday": "Sat",
+   "week": 26,
+   "phase": 3,
+   "type": "mock",
+   "title": "Mock exam 3",
+   "minutes": 300,
+   "tasks": [
+    "Same start time as your exam appointment",
+    "Two 135-minute sessions, 90 questions each, calculator only",
+    "Session 1: Ethics, Quant, Economics, FSA, Corporate Issuers",
+    "Session 2: Equity, Fixed Income, Derivatives, Alternatives, Portfolio"
+   ],
+   "modules": []
+  },
+  {
+   "day": 182,
+   "date": "2027-04-25",
+   "weekday": "Sun",
+   "week": 26,
+   "phase": 3,
+   "type": "mock-review",
+   "title": "Review mock 3",
+   "minutes": 240,
+   "tasks": [
+    "Review the mock for as long as it took to sit",
+    "Every miss goes into the error log",
+    "Score each topic: under 60% gets a focused session this week"
+   ],
+   "modules": []
+  },
+  {
+   "day": 183,
+   "date": "2027-04-26",
+   "weekday": "Mon",
+   "week": 27,
+   "phase": 3,
+   "type": "focus",
+   "title": "Fix what the mocks exposed",
+   "minutes": 120,
+   "tasks": [
+    "Focused session on your weakest mock topic",
+    "20 min formulas",
+    "20 min Ethics",
+    "Mixed questions; aim for 70%+"
+   ],
+   "modules": []
+  },
+  {
+   "day": 184,
+   "date": "2027-04-27",
+   "weekday": "Tue",
+   "week": 27,
+   "phase": 3,
+   "type": "focus",
+   "title": "Fix what the mocks exposed",
+   "minutes": 120,
+   "tasks": [
+    "Focused session on your weakest mock topic",
+    "20 min formulas",
+    "20 min Ethics",
+    "Mixed questions; aim for 70%+"
+   ],
+   "modules": []
+  },
+  {
+   "day": 185,
+   "date": "2027-04-28",
+   "weekday": "Wed",
+   "week": 27,
+   "phase": 3,
+   "type": "focus",
+   "title": "Fix what the mocks exposed",
+   "minutes": 120,
+   "tasks": [
+    "Focused session on your weakest mock topic",
+    "20 min formulas",
+    "20 min Ethics",
+    "Mixed questions; aim for 70%+"
+   ],
+   "modules": []
+  },
+  {
+   "day": 186,
+   "date": "2027-04-29",
+   "weekday": "Thu",
+   "week": 27,
+   "phase": 3,
+   "type": "focus",
+   "title": "Fix what the mocks exposed",
+   "minutes": 120,
+   "tasks": [
+    "Focused session on your weakest mock topic",
+    "20 min formulas",
+    "20 min Ethics",
+    "Mixed questions; aim for 70%+"
+   ],
+   "modules": []
+  },
+  {
+   "day": 187,
+   "date": "2027-04-30",
+   "weekday": "Fri",
+   "week": 27,
+   "phase": 3,
+   "type": "focus",
+   "title": "Fix what the mocks exposed",
+   "minutes": 120,
+   "tasks": [
+    "Focused session on your weakest mock topic",
+    "20 min formulas",
+    "20 min Ethics",
+    "Mixed questions; aim for 70%+"
+   ],
+   "modules": []
+  },
+  {
+   "day": 188,
+   "date": "2027-05-01",
+   "weekday": "Sat",
+   "week": 27,
+   "phase": 3,
+   "type": "mock",
+   "title": "Mock exam 4",
+   "minutes": 300,
+   "tasks": [
+    "Same start time as your exam appointment",
+    "Two 135-minute sessions, 90 questions each, calculator only",
+    "Session 1: Ethics, Quant, Economics, FSA, Corporate Issuers",
+    "Session 2: Equity, Fixed Income, Derivatives, Alternatives, Portfolio"
+   ],
+   "modules": []
+  },
+  {
+   "day": 189,
+   "date": "2027-05-02",
+   "weekday": "Sun",
+   "week": 27,
+   "phase": 3,
+   "type": "mock-review",
+   "title": "Review mock 4",
+   "minutes": 240,
+   "tasks": [
+    "Review the mock for as long as it took to sit",
+    "Every miss goes into the error log",
+    "Score each topic: under 60% gets a focused session this week"
+   ],
+   "modules": []
+  },
+  {
+   "day": 190,
+   "date": "2027-05-03",
+   "weekday": "Mon",
+   "week": 28,
+   "phase": 3,
+   "type": "light",
+   "title": "Light week: formulas and Ethics",
+   "minutes": 60,
+   "tasks": [
+    "20 min formulas",
+    "20 min Ethics cases",
+    "No new material; sleep at your normal time"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3",
+    "ethics/standard-4",
+    "ethics/standard-5",
+    "ethics/standard-6",
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 191,
+   "date": "2027-05-04",
+   "weekday": "Tue",
+   "week": 28,
+   "phase": 3,
+   "type": "light",
+   "title": "Light week: formulas and Ethics",
+   "minutes": 60,
+   "tasks": [
+    "20 min formulas",
+    "20 min Ethics cases",
+    "No new material; sleep at your normal time"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3",
+    "ethics/standard-4",
+    "ethics/standard-5",
+    "ethics/standard-6",
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 192,
+   "date": "2027-05-05",
+   "weekday": "Wed",
+   "week": 28,
+   "phase": 3,
+   "type": "light",
+   "title": "Light week: formulas and Ethics",
+   "minutes": 60,
+   "tasks": [
+    "20 min formulas",
+    "20 min Ethics cases",
+    "No new material; sleep at your normal time"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3",
+    "ethics/standard-4",
+    "ethics/standard-5",
+    "ethics/standard-6",
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 193,
+   "date": "2027-05-06",
+   "weekday": "Thu",
+   "week": 28,
+   "phase": 3,
+   "type": "light",
+   "title": "Light week: formulas and Ethics",
+   "minutes": 60,
+   "tasks": [
+    "20 min formulas",
+    "20 min Ethics cases",
+    "No new material; sleep at your normal time"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3",
+    "ethics/standard-4",
+    "ethics/standard-5",
+    "ethics/standard-6",
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 194,
+   "date": "2027-05-07",
+   "weekday": "Fri",
+   "week": 28,
+   "phase": 3,
+   "type": "light",
+   "title": "Light week: formulas and Ethics",
+   "minutes": 60,
+   "tasks": [
+    "20 min formulas",
+    "20 min Ethics cases",
+    "No new material; sleep at your normal time"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3",
+    "ethics/standard-4",
+    "ethics/standard-5",
+    "ethics/standard-6",
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 195,
+   "date": "2027-05-08",
+   "weekday": "Sat",
+   "week": 28,
+   "phase": 3,
+   "type": "light",
+   "title": "Light week: formulas and Ethics",
+   "minutes": 60,
+   "tasks": [
+    "20 min formulas",
+    "20 min Ethics cases",
+    "No new material; sleep at your normal time"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3",
+    "ethics/standard-4",
+    "ethics/standard-5",
+    "ethics/standard-6",
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 196,
+   "date": "2027-05-09",
+   "weekday": "Sun",
+   "week": 28,
+   "phase": 3,
+   "type": "light",
+   "title": "Light week: formulas and Ethics",
+   "minutes": 60,
+   "tasks": [
+    "20 min formulas",
+    "20 min Ethics cases",
+    "No new material; sleep at your normal time"
+   ],
+   "modules": [
+    "ethics/ethics-and-trust",
+    "ethics/code-and-standards",
+    "ethics/standard-1",
+    "ethics/standard-2",
+    "ethics/standard-3",
+    "ethics/standard-4",
+    "ethics/standard-5",
+    "ethics/standard-6",
+    "ethics/standard-7",
+    "ethics/gips",
+    "ethics/ethics-application"
+   ]
+  },
+  {
+   "day": 197,
+   "date": "2027-05-10",
+   "weekday": "Mon",
+   "week": 29,
+   "phase": 4,
+   "type": "exam",
+   "title": "Exam window (11–17 May)",
+   "minutes": 40,
+   "tasks": [
+    "No new material and no full mock in the last 2–3 days",
+    "20 min formulas, 20 min Ethics",
+    "Exam day: passport + approved calculator, arrive 30 min early",
+    "Pace: Q30 by 45 min, Q60 by 90 min; answer every question"
+   ],
+   "modules": []
+  },
+  {
+   "day": 198,
+   "date": "2027-05-11",
+   "weekday": "Tue",
+   "week": 29,
+   "phase": 4,
+   "type": "exam",
+   "title": "Exam window (11–17 May)",
+   "minutes": 40,
+   "tasks": [
+    "No new material and no full mock in the last 2–3 days",
+    "20 min formulas, 20 min Ethics",
+    "Exam day: passport + approved calculator, arrive 30 min early",
+    "Pace: Q30 by 45 min, Q60 by 90 min; answer every question"
+   ],
+   "modules": []
+  },
+  {
+   "day": 199,
+   "date": "2027-05-12",
+   "weekday": "Wed",
+   "week": 29,
+   "phase": 4,
+   "type": "exam",
+   "title": "Exam window (11–17 May)",
+   "minutes": 40,
+   "tasks": [
+    "No new material and no full mock in the last 2–3 days",
+    "20 min formulas, 20 min Ethics",
+    "Exam day: passport + approved calculator, arrive 30 min early",
+    "Pace: Q30 by 45 min, Q60 by 90 min; answer every question"
+   ],
+   "modules": []
+  },
+  {
+   "day": 200,
+   "date": "2027-05-13",
+   "weekday": "Thu",
+   "week": 29,
+   "phase": 4,
+   "type": "exam",
+   "title": "Exam window (11–17 May)",
+   "minutes": 40,
+   "tasks": [
+    "No new material and no full mock in the last 2–3 days",
+    "20 min formulas, 20 min Ethics",
+    "Exam day: passport + approved calculator, arrive 30 min early",
+    "Pace: Q30 by 45 min, Q60 by 90 min; answer every question"
+   ],
+   "modules": []
+  },
+  {
+   "day": 201,
+   "date": "2027-05-14",
+   "weekday": "Fri",
+   "week": 29,
+   "phase": 4,
+   "type": "exam",
+   "title": "Exam window (11–17 May)",
+   "minutes": 40,
+   "tasks": [
+    "No new material and no full mock in the last 2–3 days",
+    "20 min formulas, 20 min Ethics",
+    "Exam day: passport + approved calculator, arrive 30 min early",
+    "Pace: Q30 by 45 min, Q60 by 90 min; answer every question"
+   ],
+   "modules": []
+  },
+  {
+   "day": 202,
+   "date": "2027-05-15",
+   "weekday": "Sat",
+   "week": 29,
+   "phase": 4,
+   "type": "exam",
+   "title": "Exam window (11–17 May)",
+   "minutes": 40,
+   "tasks": [
+    "No new material and no full mock in the last 2–3 days",
+    "20 min formulas, 20 min Ethics",
+    "Exam day: passport + approved calculator, arrive 30 min early",
+    "Pace: Q30 by 45 min, Q60 by 90 min; answer every question"
+   ],
+   "modules": []
+  },
+  {
+   "day": 203,
+   "date": "2027-05-16",
+   "weekday": "Sun",
+   "week": 29,
+   "phase": 4,
+   "type": "exam",
+   "title": "Exam window (11–17 May)",
+   "minutes": 40,
+   "tasks": [
+    "No new material and no full mock in the last 2–3 days",
+    "20 min formulas, 20 min Ethics",
+    "Exam day: passport + approved calculator, arrive 30 min early",
+    "Pace: Q30 by 45 min, Q60 by 90 min; answer every question"
+   ],
+   "modules": []
+  },
+  {
+   "day": 204,
+   "date": "2027-05-17",
+   "weekday": "Mon",
+   "week": 30,
+   "phase": 4,
+   "type": "exam",
+   "title": "Exam window (11–17 May)",
+   "minutes": 40,
+   "tasks": [
+    "No new material and no full mock in the last 2–3 days",
+    "20 min formulas, 20 min Ethics",
+    "Exam day: passport + approved calculator, arrive 30 min early",
+    "Pace: Q30 by 45 min, Q60 by 90 min; answer every question"
+   ],
+   "modules": []
+  }
+ ]
+}

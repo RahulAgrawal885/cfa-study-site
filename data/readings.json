@@ -1,0 +1,614 @@
+[
+{
+"n": 1,
+"title": "Returns of Financial Assets and Instruments",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 18
+},
+{
+"n": 2,
+"title": "Types of Financial Returns",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 34
+},
+{
+"n": 3,
+"title": "Benchmarking Returns",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 47
+},
+{
+"n": 4,
+"title": "The Time Value of Money in Finance",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 70
+},
+{
+"n": 5,
+"title": "Statistical Characteristics of Asset Returns",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 90
+},
+{
+"n": 6,
+"title": "Statistical Distributions for Financial Asset Prices and Returns",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 113
+},
+{
+"n": 7,
+"title": "Estimation and Hypothesis Testing",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 141
+},
+{
+"n": 8,
+"title": "The Return and Risk of a Financial Portfolio",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 186
+},
+{
+"n": 9,
+"title": "Simulation of Financial Asset Prices and Returns",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 226
+},
+{
+"n": 10,
+"title": "Applications of Simple Linear Regression in Finance",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 241
+},
+{
+"n": 11,
+"title": "Introduction to Financial Data Science",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 270
+},
+{
+"n": 12,
+"title": "The Firm and Market Structures",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 283
+},
+{
+"n": 13,
+"title": "Understanding Business Cycles",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 308
+},
+{
+"n": 14,
+"title": "Fiscal Policy",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 319
+},
+{
+"n": 15,
+"title": "Monetary Policy",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 332
+},
+{
+"n": 16,
+"title": "Introduction to Geopolitics",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 347
+},
+{
+"n": 17,
+"title": "International Trade",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 357
+},
+{
+"n": 18,
+"title": "Capital Flows and the FX Market",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 368
+},
+{
+"n": 19,
+"title": "Exchange Rate Calculations",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 382
+},
+{
+"n": 20,
+"title": "Organizational Forms, Corporate Issuer Features, and Ownership",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 392
+},
+{
+"n": 21,
+"title": "Investors and Other Stakeholders",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 399
+},
+{
+"n": 22,
+"title": "Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 408
+},
+{
+"n": 23,
+"title": "Working Capital and Liquidity",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 418
+},
+{
+"n": 24,
+"title": "Capital Investments and Capital Allocation",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 429
+},
+{
+"n": 25,
+"title": "Capital Structure",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 443
+},
+{
+"n": 26,
+"title": "Business Models",
+"file": "Book-1-Quant-Econ-CorpFin.pdf",
+"page": 459
+},
+{
+"n": 27,
+"title": "Introduction to Financial Statement Analysis",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 15
+},
+{
+"n": 28,
+"title": "Analyzing Income Statements",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 30
+},
+{
+"n": 29,
+"title": "Analyzing Balance Sheets",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 68
+},
+{
+"n": 30,
+"title": "Analyzing Statements of Cash Flows I",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 83
+},
+{
+"n": 31,
+"title": "Analyzing Statements of Cash Flows II",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 114
+},
+{
+"n": 32,
+"title": "Analysis of Inventories",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 124
+},
+{
+"n": 33,
+"title": "Analysis of Long-Term Assets",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 146
+},
+{
+"n": 34,
+"title": "Topics in Long-Term Liabilities and Equity",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 166
+},
+{
+"n": 35,
+"title": "Analysis of Income Taxes",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 193
+},
+{
+"n": 36,
+"title": "Financial Reporting Quality",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 216
+},
+{
+"n": 37,
+"title": "Financial Analysis Techniques",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 236
+},
+{
+"n": 38,
+"title": "Introduction to Financial Statement Modeling",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 271
+},
+{
+"n": 39,
+"title": "Equity Instrument Features",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 284
+},
+{
+"n": 40,
+"title": "Equity Jurisdictions, Classes, and the Voting Process",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 290
+},
+{
+"n": 41,
+"title": "Equity Issuance and Trading",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 296
+},
+{
+"n": 42,
+"title": "Sources of Equity Returns",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 308
+},
+{
+"n": 43,
+"title": "Introduction to Equity Valuation",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 317
+},
+{
+"n": 44,
+"title": "Discounted Cash Flow (DCF) and Growth Models",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 330
+},
+{
+"n": 45,
+"title": "Relative Value Equity Valuation Approaches",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 348
+},
+{
+"n": 46,
+"title": "Financial Statement Forecasting in Equity Valuation",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 367
+},
+{
+"n": 47,
+"title": "Industry and Competitive Analysis",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 380
+},
+{
+"n": 48,
+"title": "Company Analysis: Past, Present, and Future",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 398
+},
+{
+"n": 49,
+"title": "Equity Analyst Research Reports",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 416
+},
+{
+"n": 50,
+"title": "The CAPM, Market Model, and Other Factor-Based Equity Models",
+"file": "Book-2-FSA-Equity.pdf",
+"page": 429
+},
+{
+"n": 51,
+"title": "Fixed-Income Instrument Features",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 14
+},
+{
+"n": 52,
+"title": "Fixed-Income Cash Flows and Types",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 22
+},
+{
+"n": 53,
+"title": "Fixed-Income Issuance and Trading",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 35
+},
+{
+"n": 54,
+"title": "Fixed-Income Markets for Corporate Issuers",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 44
+},
+{
+"n": 55,
+"title": "Fixed-Income Markets for Government Issuers",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 56
+},
+{
+"n": 56,
+"title": "Fixed-Income Bond Valuation: Prices and Yields",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 63
+},
+{
+"n": 57,
+"title": "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 76
+},
+{
+"n": 58,
+"title": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 88
+},
+{
+"n": 59,
+"title": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 94
+},
+{
+"n": 60,
+"title": "Interest Rate Risk and Return",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 107
+},
+{
+"n": 61,
+"title": "Yield-Based Bond Duration Measures and Properties",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 119
+},
+{
+"n": 62,
+"title": "Yield-Based Bond Convexity and Portfolio Properties",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 127
+},
+{
+"n": 63,
+"title": "Curve-Based and Empirical Fixed-Income Risk Measures",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 137
+},
+{
+"n": 64,
+"title": "Credit Risk",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 146
+},
+{
+"n": 65,
+"title": "Credit Analysis for Government Issuers",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 159
+},
+{
+"n": 66,
+"title": "Credit Analysis for Corporate Issuers",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 163
+},
+{
+"n": 67,
+"title": "Fixed-Income Securitization",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 172
+},
+{
+"n": 68,
+"title": "Asset-Backed Security (ABS) Instrument and Market Features",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 178
+},
+{
+"n": 69,
+"title": "Mortgage-Backed Security (MBS) Instrument and Market Features",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 187
+},
+{
+"n": 70,
+"title": "Derivative Instrument and Derivative Market Features",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 200
+},
+{
+"n": 71,
+"title": "Forward Commitment and Contingent Claim Features and Instruments",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 209
+},
+{
+"n": 72,
+"title": "Derivative Benefits, Risks, and Issuer and Investor Uses",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 222
+},
+{
+"n": 73,
+"title": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 229
+},
+{
+"n": 74,
+"title": "Pricing and Valuation of Forward Contracts",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 237
+},
+{
+"n": 75,
+"title": "Pricing and Valuation of Futures Contracts",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 243
+},
+{
+"n": 76,
+"title": "Pricing and Valuation of Interest Rate and Other Swaps",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 248
+},
+{
+"n": 77,
+"title": "Pricing and Valuation of Options",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 252
+},
+{
+"n": 78,
+"title": "Option Replication Using Put-Call Parity",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 262
+},
+{
+"n": 79,
+"title": "Valuing a Derivative Using a One-Period Binomial Model",
+"file": "Book-3-FixedIncome-Derivatives.pdf",
+"page": 269
+},
+{
+"n": 80,
+"title": "Alternative Investment Features, Methods, and Structures",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 14
+},
+{
+"n": 81,
+"title": "Alternative Investment Performance and Returns",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 23
+},
+{
+"n": 82,
+"title": "Investments in Private Capital: Equity and Debt",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 35
+},
+{
+"n": 83,
+"title": "Real Estate and Infrastructure",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 43
+},
+{
+"n": 84,
+"title": "Natural Resources",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 52
+},
+{
+"n": 85,
+"title": "Hedge Funds",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 58
+},
+{
+"n": 86,
+"title": "Introduction to Digital Assets",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 66
+},
+{
+"n": 87,
+"title": "Portfolio Risk and Return: Part I",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 82
+},
+{
+"n": 88,
+"title": "Portfolio Risk and Return: Part II",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 104
+},
+{
+"n": 89,
+"title": "Portfolio Management: An Overview",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 133
+},
+{
+"n": 90,
+"title": "Basics of Portfolio Planning and Construction",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 147
+},
+{
+"n": 91,
+"title": "The Behavioral Biases of Individuals",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 161
+},
+{
+"n": 92,
+"title": "Introduction to Risk Management",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 179
+},
+{
+"n": 93,
+"title": "Ethics and Trust in the Investment Profession",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 192
+},
+{
+"n": 94,
+"title": "Code of Ethics and Standards of Professional Conduct",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 201
+},
+{
+"n": 95,
+"title": "Guidance for Standard I: Professionalism",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 207
+},
+{
+"n": 96,
+"title": "Guidance for Standard II: Integrity of Capital Markets",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 216
+},
+{
+"n": 97,
+"title": "Guidance for Standard III: Duties to Clients",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 220
+},
+{
+"n": 98,
+"title": "Guidance for Standard IV: Duties to Employers",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 229
+},
+{
+"n": 99,
+"title": "Guidance for Standard V: Investment Analysis, Recommendations, and Actions",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 235
+},
+{
+"n": 100,
+"title": "Guidance for Standard VI: Conflicts of Interest",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 241
+},
+{
+"n": 101,
+"title": "Guidance for Standard VII: Responsibilities as a CFA Institute Member or Candidate",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 246
+},
+{
+"n": 102,
+"title": "Application of the Code and Standards: Level I",
+"file": "Book-4-Alts-PM-Ethics.pdf",
+"page": 250
+}
+]

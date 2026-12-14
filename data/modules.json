@@ -1,0 +1,156 @@
+{
+  "_comment": "Topic order, hour budget and weeks come from the CFA Level I Study Guide. Module titles follow the recent Level I curriculum; check them against the 2027 topic outline and rename here if the Institute changed any. Run `node scripts/build-plan.mjs` after editing.",
+  "start": "2026-10-26",
+  "examWindow": ["2027-05-11", "2027-05-17"],
+  "holidayWeek": 10,
+  "topics": [
+    {
+      "id": "quant", "name": "Quantitative Methods", "weight": "11–14%", "hours": 30, "weeks": 3, "color": "#2a78d6",
+      "modules": [
+        ["rates-and-returns", "Rates and Returns"],
+        ["time-value-of-money", "Time Value of Money in Finance"],
+        ["statistical-measures", "Statistical Measures of Asset Returns"],
+        ["probability-trees", "Probability Trees and Conditional Expectations"],
+        ["portfolio-mathematics", "Portfolio Mathematics"],
+        ["simulation-methods", "Simulation Methods"],
+        ["estimation-and-inference", "Estimation and Inference"],
+        ["hypothesis-testing", "Hypothesis Testing"],
+        ["tests-of-independence", "Parametric and Non-Parametric Tests of Independence"],
+        ["simple-linear-regression", "Simple Linear Regression"],
+        ["big-data-techniques", "Introduction to Big Data Techniques"]
+      ]
+    },
+    {
+      "id": "econ", "name": "Economics", "weight": "6–9%", "hours": 22, "weeks": 2, "color": "#1baf7a",
+      "modules": [
+        ["market-structures", "Firms and Market Structures"],
+        ["business-cycles", "Understanding Business Cycles"],
+        ["fiscal-policy", "Fiscal Policy"],
+        ["monetary-policy", "Monetary Policy"],
+        ["geopolitics", "Introduction to Geopolitics"],
+        ["international-trade", "International Trade"],
+        ["capital-flows-fx", "Capital Flows and the FX Market"],
+        ["exchange-rate-calculations", "Exchange Rate Calculations"]
+      ]
+    },
+    {
+      "id": "fsa", "name": "Financial Statement Analysis", "weight": "11–14%", "hours": 48, "weeks": 4, "color": "#e06c1f",
+      "modules": [
+        ["intro-fsa", "Introduction to Financial Statement Analysis"],
+        ["income-statements", "Analyzing Income Statements"],
+        ["balance-sheets", "Analyzing Balance Sheets"],
+        ["cash-flows-1", "Analyzing Statements of Cash Flows I"],
+        ["cash-flows-2", "Analyzing Statements of Cash Flows II"],
+        ["inventories", "Analysis of Inventories"],
+        ["long-term-assets", "Analysis of Long-Term Assets"],
+        ["long-term-liabilities", "Topics in Long-Term Liabilities and Equity"],
+        ["income-taxes", "Analysis of Income Taxes"],
+        ["reporting-quality", "Financial Reporting Quality"],
+        ["analysis-techniques", "Financial Analysis Techniques"],
+        ["fs-modeling", "Introduction to Financial Statement Modeling"]
+      ]
+    },
+    {
+      "id": "corp", "name": "Corporate Issuers", "weight": "6–9%", "hours": 12, "weeks": 1, "color": "#8a5cd1",
+      "modules": [
+        ["organizational-forms", "Organizational Forms, Corporate Issuer Features, and Ownership"],
+        ["stakeholders-governance", "Investors, Other Stakeholders and Corporate Governance"],
+        ["working-capital", "Working Capital and Liquidity"],
+        ["capital-investments", "Capital Investments and Capital Allocation"],
+        ["capital-structure", "Capital Structure"],
+        ["business-models", "Business Models"]
+      ]
+    },
+    {
+      "id": "equity", "name": "Equity Investments", "weight": "11–14%", "hours": 26, "weeks": 2, "color": "#d23f6a",
+      "modules": [
+        ["market-organization", "Market Organization and Structure"],
+        ["market-indexes", "Security Market Indexes"],
+        ["market-efficiency", "Market Efficiency"],
+        ["equity-securities", "Overview of Equity Securities"],
+        ["company-analysis-past", "Company Analysis: Past and Present"],
+        ["industry-analysis", "Industry and Competitive Analysis"],
+        ["company-forecasting", "Company Analysis: Forecasting"],
+        ["equity-valuation", "Equity Valuation: Concepts and Basic Tools"]
+      ]
+    },
+    {
+      "id": "fixed-income", "name": "Fixed Income", "weight": "11–14%", "hours": 38, "weeks": 3, "color": "#0f8fa0",
+      "modules": [
+        ["instrument-features", "Fixed-Income Instrument Features"],
+        ["cash-flows-and-types", "Fixed-Income Cash Flows and Types"],
+        ["issuance-and-trading", "Fixed-Income Issuance and Trading"],
+        ["corporate-markets", "Fixed-Income Markets for Corporate Issuers"],
+        ["government-markets", "Fixed-Income Markets for Government Issuers"],
+        ["prices-and-yields", "Bond Valuation: Prices and Yields"],
+        ["fixed-rate-yields", "Yield and Yield Spread Measures for Fixed-Rate Bonds"],
+        ["floating-rate-yields", "Yield and Yield Spread Measures for Floating-Rate Instruments"],
+        ["term-structure", "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"],
+        ["interest-rate-risk", "Interest Rate Risk and Return"],
+        ["duration", "Yield-Based Bond Duration Measures and Properties"],
+        ["convexity", "Yield-Based Bond Convexity and Portfolio Properties"],
+        ["curve-based-risk", "Curve-Based and Empirical Fixed-Income Risk Measures"],
+        ["credit-risk", "Credit Risk"],
+        ["credit-government", "Credit Analysis for Government Issuers"],
+        ["credit-corporate", "Credit Analysis for Corporate Issuers"],
+        ["securitization", "Fixed-Income Securitization"],
+        ["abs", "Asset-Backed Security (ABS) Instrument and Market Features"],
+        ["mbs", "Mortgage-Backed Security (MBS) Instrument and Market Features"]
+      ]
+    },
+    {
+      "id": "derivatives", "name": "Derivatives and Risk Management", "weight": "5–8%", "hours": 24, "weeks": 2, "color": "#b8860b",
+      "modules": [
+        ["derivative-markets", "Derivative Instrument and Derivative Market Features"],
+        ["forwards-and-contingent-claims", "Forward Commitment and Contingent Claim Features and Instruments"],
+        ["derivative-uses", "Derivative Benefits, Risks, and Issuer and Investor Uses"],
+        ["arbitrage-cost-of-carry", "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"],
+        ["forward-pricing", "Pricing and Valuation of Forward Contracts"],
+        ["futures-pricing", "Pricing and Valuation of Futures Contracts"],
+        ["swap-pricing", "Pricing and Valuation of Interest Rate Swaps and Other Swaps"],
+        ["option-pricing", "Pricing and Valuation of Options"],
+        ["put-call-parity", "Option Replication Using Put–Call Parity"],
+        ["binomial-model", "Valuing a Derivative Using a One-Period Binomial Model"]
+      ]
+    },
+    {
+      "id": "alternatives", "name": "Alternative Investments", "weight": "7–10%", "hours": 12, "weeks": 1, "color": "#5a7d2a",
+      "modules": [
+        ["alt-features", "Alternative Investment Features, Methods, and Structures"],
+        ["alt-performance", "Alternative Investment Performance and Returns"],
+        ["private-capital", "Investments in Private Capital: Equity and Debt"],
+        ["real-estate-infrastructure", "Real Estate and Infrastructure"],
+        ["natural-resources", "Natural Resources"],
+        ["hedge-funds", "Hedge Funds"],
+        ["digital-assets", "Introduction to Digital Assets"]
+      ]
+    },
+    {
+      "id": "portfolio", "name": "Portfolio Construction", "weight": "8–12%", "hours": 12, "weeks": 1, "color": "#6b6bd6",
+      "modules": [
+        ["pm-overview", "Portfolio Management: An Overview"],
+        ["risk-return-1", "Portfolio Risk and Return: Part I"],
+        ["risk-return-2", "Portfolio Risk and Return: Part II (CAPM)"],
+        ["portfolio-planning", "Basics of Portfolio Planning and Construction"],
+        ["behavioral-biases", "The Behavioral Biases of Individuals"],
+        ["risk-management", "Introduction to Risk Management"]
+      ]
+    },
+    {
+      "id": "ethics", "name": "Ethical and Professional Standards", "weight": "10–15%", "hours": 24, "weeks": 2, "color": "#c0392b",
+      "modules": [
+        ["ethics-and-trust", "Ethics and Trust in the Investment Profession"],
+        ["code-and-standards", "Code of Ethics and Standards of Professional Conduct"],
+        ["standard-1", "Standard I: Professionalism"],
+        ["standard-2", "Standard II: Integrity of Capital Markets"],
+        ["standard-3", "Standard III: Duties to Clients"],
+        ["standard-4", "Standard IV: Duties to Employers"],
+        ["standard-5", "Standard V: Investment Analysis, Recommendations, and Actions"],
+        ["standard-6", "Standard VI: Conflicts of Interest"],
+        ["standard-7", "Standard VII: Responsibilities as a CFA Member or Candidate"],
+        ["gips", "Introduction to the Global Investment Performance Standards (GIPS)"],
+        ["ethics-application", "Ethics Application: Case Practice"]
+      ]
+    }
+  ]
+}
